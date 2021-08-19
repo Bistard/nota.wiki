@@ -25,6 +25,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 ## 八月 - August
 * Core
   * [ ] 🚴‍♂️implement MVVM
+    * [ ] two-way data binding
   * [ ] dependency injection
   * [ ] log services
   * [ ] Dispose pattern
