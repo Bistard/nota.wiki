@@ -13,8 +13,8 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 ├─base # 基础公用                                                                                          
 │  ├─browser # 通用视图元件                                                                                          
 │  ├─common # 公用js文件                                                                                          
-│  ├─ipc # electron相关API代码                                                                                          
-│  └─node # nodeJS相关API代码                                                                                          
+│  ├─ipc # IPC相关接口                                                                                        
+│  └─node # nodeJS相关接口
 ├─code # 主入口                                                                                          
 │  ├─common # 公用js文件                                                                                          
 │  ├─electron-main # electron主入口                                                                                          
@@ -27,7 +27,8 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [ ] 🚴‍♂️implement MVVM
   * [ ] dependency injection
   * [ ] log services
-  * [ ] event emitter
+  * [ ] Dispose pattern
+    * [ ] eventEmitter
 * features
   * [ ] ...
 
