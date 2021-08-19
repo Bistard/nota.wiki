@@ -25,6 +25,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 ## 八月 - August
 * Core
   * [ ] ~~implement MVVM~~            # MVVM一大特色是two-way data binding, 但其全程检测数据变化会影响性能, 因此目前认为不适合所有部件全部按MVVM架构设计.
+    * [ ] observer pattern
     * [ ] 🚴‍♂️event system 事件系统
       * [ ] Dispose pattern
   * [ ] dependency injection
