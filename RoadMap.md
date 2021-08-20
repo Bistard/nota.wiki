@@ -41,7 +41,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [ ] dispose pattern
 * Discussion
   * [ ] tabBar design
-  * ...
+  * [ ] UI overview design
 
 
 
