@@ -33,7 +33,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [ ] dialogService
 * Feature
   * editor
-    * [ ] 🚴‍♂️open .md file
+    * [x] open .md file
     * [ ] 🚴‍♂️save .md file
 * Research
   * [ ] dependency injection
