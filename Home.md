@@ -33,6 +33,5 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [ ] dependency injection
   * [ ] log services
 * features
-  * [ ] 🚴‍♂️open .md
-    * [ ] complete file.ts
+  * [ ] 🚴‍♂️open .md file
 
