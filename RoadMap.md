@@ -31,6 +31,8 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * services
     * [ ] logService
     * [ ] dialogService
+  * [ ] ThemeSystem
+    * [ ] color.ts
 * Feature
   * editor
     * [x] open .md file
