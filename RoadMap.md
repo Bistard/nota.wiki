@@ -33,11 +33,11 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [ ] dialogService
   * [ ] ThemeSystem
     * [ ] color.ts
-  * [ ] NoteBookManager
+  * [ ] 🚴‍♂️NoteBookManager
 * Feature
   * editor
     * [x] open .md file
-    * [ ] 🚴‍♂️save .md file
+    * [ ] save .md file
 * Research
   * [ ] dependency injection
   * [x] observer pattern
