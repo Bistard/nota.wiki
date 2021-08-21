@@ -34,6 +34,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [ ] ThemeSystem
     * [ ] color.ts
   * [x] fileSystem
+    * [ ] 🚴‍♂️local config (.mdnote) 本地文件管理 (类似于.git, .github, .vscode)
     * [ ] 🚴‍♂️NoteBookManager类
     * [ ] NoteBook类
 * Feature
