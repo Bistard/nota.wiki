@@ -33,15 +33,17 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [ ] dialogService
   * [ ] ThemeSystem
     * [ ] color.ts
-  * [ ] 🚴‍♂️NoteBookManager
+  * [x] fileSystem
+    * [ ] 🚴‍♂️NoteBookManager类
+    * [ ] NoteBook类
 * Feature
   * editor
     * [x] open .md file
     * [ ] save .md file
 * Research
-  * [ ] dependency injection
-  * [x] observer pattern
-  * [ ] dispose pattern
+  * [ ] dependency injection 依赖注入
+  * [x] observer pattern 观察者模式
+  * [ ] dispose pattern dispose模式
 * Discussion
   * [ ] tabBar design
   * [ ] UI overview design
