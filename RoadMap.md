@@ -2,8 +2,9 @@
 | mark        | Description |
 | ----------- | ----------- |
 | bullet      | not started |
-| check mark  | completed   |
-| 🚴‍♂️          | on-going    |
+| checkmark   | completed   |
+| 🐄          | on-going (Chris)|
+| ❓           | on-going (jody) |
 | 🚳          | not for now |
 | ...         | lots of unfinished |
 ## Description
@@ -29,13 +30,13 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [ ] 🚳~~implement MVVM~~ # MVVM一大特色是two-way data binding, 但其全程检测数据变化会影响性能, 因此目前认为不适合所有部件全部按MVVM架构设计.
   * [x] eventEmitter
   * [ ] services
-    * [ ] 🚴‍♂️ logService
+    * [ ] ❓ logService
     * [ ] dialogService
   * [ ] ThemeSystem
     * [ ] color.ts
   * [x] fileSystem
-    * [ ] 🚴‍♂️ local config (.mdnote) 本地文件管理 (类似于.git, .github, .vscode)
-    * [ ] 🚴‍♂️ NoteBookManager类
+    * [ ] 🐄 local config (.mdnote) 本地文件管理 (类似于.git, .github, .vscode)
+    * [ ] 🐄 NoteBookManager类
     * [ ] NoteBook类
 * Feature
   * editor
