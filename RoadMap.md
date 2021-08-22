@@ -4,7 +4,9 @@
 | bullet      | not started |
 | checkmark   | completed   |
 | 🐄          | on-going (Chris)|
-| ❓           | on-going (jody) |
+| ❓           | on-going (Jody) |
+| ❓           | on-going (Sherry) |
+| ❓           | on-going (Cindy) |
 | 🚳          | not for now |
 | ...         | lots of unfinished |
 ## Description
@@ -32,8 +34,6 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [ ] services
     * [ ] ❓ logService
     * [ ] dialogService
-  * [ ] ThemeSystem
-    * [ ] color.ts
   * [x] fileSystem
     * [ ] 🐄 local config (.mdnote) 本地文件管理 (类似于.git, .github, .vscode)
     * [ ] 🐄 NoteBookManager类
