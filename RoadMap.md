@@ -27,6 +27,9 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 │      └─service       # 服务类 (暂定)
 └─styles # css文件
 ```
+## 九月 - September
+* Feature
+  * [ ] outlineView (使用观察者模式)
 ## 八月 - August
 * Core
   * [ ] 🚳~~implement MVVM~~ # MVVM一大特色是two-way data binding, 但其全程检测数据变化会影响性能, 因此目前认为不适合所有部件全部按MVVM架构设计.
@@ -43,6 +46,8 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * editor
     * [x] open .md file
     * [ ] save .md file
+  * [ ] ⚡️ Context Menu (Right-Click-Menu)
+  * [ ] ⚡️ Tray
 * Research
   * [ ] dependency injection 依赖注入
   * [x] observer pattern 观察者模式
@@ -50,8 +55,3 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 * Discussion
   * [ ] tabBar design
   * [ ] UI overview design
-* General
-  * [ ] ⚡️ Context Menu (Right-Click-Menu)
-  * [ ] ⚡️ Tray
-
-
