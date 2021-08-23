@@ -28,8 +28,11 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 └─styles # css文件
 ```
 ## 九月 - September
+* Core
 * Feature
   * [ ] outlineView (使用观察者模式)
+* Research
+* Discussion
 ## 八月 - August
 * Core
   * [ ] 🚳~~implement MVVM~~ # MVVM一大特色是two-way data binding, 但其全程检测数据变化会影响性能, 因此目前认为不适合所有部件全部按MVVM架构设计.
