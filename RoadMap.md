@@ -14,17 +14,19 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 ## Folder Structure (2021.8.19)
 ```plaintext
 ├─assets # 静态资源
-├─base   # 基础公用
-│  ├─browser       # 通用视图元件
-│  ├─common        # 公用js文件
+├─base   # 基础代码
+│  ├─browser       # 通用元件
+│  │  ├─basic          # 基础元件
+│  │  └─secondary      # 复合元件
+│  ├─common        # 公用ts文件
 │  ├─ipc           # IPC相关接口
 │  └─node          # nodeJS相关接口
 ├─code   # 主入口
-│  ├─common        # 公用js文件
+│  ├─common        # 公用ts文件
 │  ├─electron-main # electron主入口
 │  └─workbench     # 渲染模块主入口
 │      ├─browser       # 组件类
-│      └─service       # 服务类 (暂定)
+│      └─service       # 服务类
 └─styles # css文件
 ```
 ## 九月 - September
