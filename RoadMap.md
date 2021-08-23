@@ -45,6 +45,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [ ] 🐄 NoteBookManager类
     * [ ] NoteBook类
   * [ ] 🐄 refactor explorer.ts
+    * A widget for every 
 * Feature
   * editor
     * [x] open .md file
