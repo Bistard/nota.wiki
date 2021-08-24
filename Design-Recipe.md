@@ -34,7 +34,7 @@ class SomeClass;
 
 #### 属性
 
-如果属性为private或者protected, 我们记以下:
+如果属性为private或者protected, 我们记以下 (不强求, 只是建议):
 
 ```ts
 class SomeClass {
