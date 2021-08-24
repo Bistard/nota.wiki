@@ -104,9 +104,9 @@ class someClass {
 
 fs.readdir(path, (err, files: string[]) => {
     if (err) {
-		// ...
-    }
 	// ...
+    }
+    // ...
 }
 ```
 
@@ -141,7 +141,7 @@ interface INoteBook {
     readonly noteBookDir: string;
     readonly firstCreatedDate?: Date;
     readonly fileTree: FileTree;
-	// ...
+    // ...
 }
 ```
 
@@ -200,10 +200,9 @@ class FileNode {
         isFolder: boolean,
         isExpand: boolean
     ) {
-	    // ...
-    }
-    
 	// ...
+    }
+    // ...
 }
 ```
 
