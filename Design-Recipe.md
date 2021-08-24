@@ -54,7 +54,7 @@ export const EVENT_EMITTER = new EventEmitter();
 
 ## 注释 - Comment
 
-注释其实是多人项目里很重要的一部分~所以我把它放在第一个.
+注释其实是多人项目里很重要的一部分😁.
 
 #### 函数注释
 
