@@ -43,6 +43,15 @@ class SomeClass {
 }
 ```
 
+#### 全局
+
+如果变量, 常数的scope是全局, 推荐如下(不强求):
+
+```ts
+export const MDNOTE_LOCAL_DIR_NAME = '.mdnote';
+export const EVENT_EMITTER = new EventEmitter();
+```
+
 ## 注释 - Comment
 
 注释其实是多人项目里很重要的一部分~所以我把它放在第一个.
