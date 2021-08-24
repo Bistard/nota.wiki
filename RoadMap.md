@@ -45,8 +45,8 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [x] fileSystem
     * [x] local config (.mdnote) 本地文件管理
     * [x] NoteBookManager类
-      * [x] NoteBook类
-        * [x] 重构FileTree类
+    * [x] NoteBook类
+      * [x] 重构FileTree类
 * Feature
   * editor
     * [x] read file
