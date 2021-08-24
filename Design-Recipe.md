@@ -1,12 +1,13 @@
 # 总览 - OverView
 
 在此页没有概括到的代码规范之外, 只要不要太离谱, 可以随意发挥, 有需要我再加~
+这里的规范比较简单, 只列出重要的部分.
 
-* [命名 - Naming](#命名 - Naming)
-* [注释 - Comments](#注释 - Comments)
-* [类型 - Type](#类型 - Type)
-* [接口 - Interface](#接口 - Interface)
-* [其他 - Others](#其他 - Others)
+* [命名 - Naming](#命名)
+* [注释 - Comments](#注释)
+* [类型 - Type](#类型)
+* [接口 - Interface](#接口)
+* [其他 - Others](#其他)
 
 ## 命名 - Naming
 
