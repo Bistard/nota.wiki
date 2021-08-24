@@ -2,7 +2,6 @@
 
 在此页没有概括到的代码规范之外, 只要不要太离谱, 可以随意发挥, 有需要我再加~
 这里的规范比较简单, 只列出重要的部分.
-
 * [命名 - Naming](#命名 - Naming)
 * [注释 - Comments](#注释 - Comments)
 * [类型 - Type](#类型 - Type)
@@ -12,8 +11,6 @@
 ## 命名 - Naming
 
 大家要用驼峰命名法 (camelCase).
-
-
 
 #### 函数
 
@@ -128,7 +125,15 @@ async function saveMarkdownFile(nodeInfo: FileNode, newPlainText: string): Promi
 接口命名**必须**在前面加一个大写的**I**代表这是一个接口!
 
 ```ts
-// src/code/common/notebook.tsinterface INoteBook {    readonly noteBookName: string;    readonly noteBookDir: string;    readonly firstCreatedDate?: Date;    readonly fileTree: FileTree;	// ...}
+// src/code/common/notebook.ts
+
+interface INoteBook {
+    readonly noteBookName: string;
+    readonly noteBookDir: string;
+    readonly firstCreatedDate?: Date;
+    readonly fileTree: FileTree;
+	// ...
+}
 ```
 
 ## 其他 - Others
@@ -144,7 +149,9 @@ this._noteBookManager = new NoteBookManager();
 多行的话, 想起来就加, 忘了也没关系滴 (~~因为我也常常忘~~):
 
 ```ts
-ipcRendererOn('openDir', (_event, path, _stat) => {    this._initNoteBookManager(path);});
+ipcRendererOn('openDir', (_event, path, _stat) => {
+    this._initNoteBookManager(path);
+});
 ```
 
 #### import路径
@@ -152,7 +159,15 @@ ipcRendererOn('openDir', (_event, path, _stat) => {    this._initNoteBookManager
 路径**必须**写成绝对路径, 这是一个很好的习惯, 因为相对路径给人的阅读压力会大很多 :-(
 
 ```ts
-// src/code/workbench.tsimport { Component, ComponentType } from "src/code/workbench/browser/component";import { IRegisterService } from "src/code/workbench/service/registerService";import { ActionViewComponent } from "src/code/workbench/browser/actionView/actionView";import { ActionBarComponent } from "src/code/workbench/browser/actionBar/actionBar";import { EditorComponent } from "src/code/workbench/browser/editor/editor";import { INoteBookManager, NoteBookManager } from "src/code/common/notebookManger";// ...
+// src/code/workbench.ts
+
+import { Component, ComponentType } from "src/code/workbench/browser/component";
+import { IRegisterService } from "src/code/workbench/service/registerService";
+import { ActionViewComponent } from "src/code/workbench/browser/actionView/actionView";
+import { ActionBarComponent } from "src/code/workbench/browser/actionBar/actionBar";
+import { EditorComponent } from "src/code/workbench/browser/editor/editor";
+import { INoteBookManager, NoteBookManager } from "src/code/common/notebookManger";
+// ...
 ```
 
 #### var关键词
@@ -164,7 +179,23 @@ ipcRendererOn('openDir', (_event, path, _stat) => {    this._initNoteBookManager
 入参太多太复杂的话, 可以考虑以下:
 
 ```ts
-// src/base/node/fileTree.tsclass FileNode {    constructor(        path: string,        name: string,        baseName: string,        nodes: Map<string, FileNode> | null,         level: number,         isFolder: boolean,        isExpand: boolean    ) {	    // ...    }    	// ...}
+// src/base/node/fileTree.ts
+
+class FileNode {
+    constructor(
+        path: string,
+        name: string,
+        baseName: string,
+        nodes: Map<string, FileNode> | null, 
+        level: number, 
+        isFolder: boolean,
+        isExpand: boolean
+    ) {
+	    // ...
+    }
+    
+	// ...
+}
 ```
 
 #### 事件注册 (EventEmitter类)
@@ -172,7 +203,8 @@ ipcRendererOn('openDir', (_event, path, _stat) => {    this._initNoteBookManager
 在注册event的时候, event名称请务必加上一个大写的**E** (和interface类似):
 
 ```ts
-EVENT_EMITTER.register('EFileOnClick', (nodeInfo: FileNode) => FileNode.fileOnClick(nodeInfo));EVENT_EMITTER.register('EFolderOnClick', (nodeInfo: FileNode) => FileNode.folderOnClick(nodeInfo));
+EVENT_EMITTER.register('EFileOnClick', (nodeInfo: FileNode) => FileNode.fileOnClick(nodeInfo));
+EVENT_EMITTER.register('EFolderOnClick', (nodeInfo: FileNode) => FileNode.folderOnClick(nodeInfo));
 ```
 
 #### 标记
@@ -180,6 +212,7 @@ EVENT_EMITTER.register('EFileOnClick', (nodeInfo: FileNode) => FileNode.fileOnCl
 某些代码准备后续回来写的时候, 可以考虑用一些标记 (目前源代码只包含下面两种), 方便到时候全局搜索, 可以快速定位哦:
 
 ```ts
-// TODO: ...// FIX: ...
+// TODO: ...
+// FIX: ...
 ```
 
