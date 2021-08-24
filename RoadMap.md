@@ -45,12 +45,12 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [x] fileSystem
     * [ ] 🐄 local config (.mdnote) 本地文件管理 (类似于.git, .github, .vscode)
     * [ ] 🐄 NoteBookManager类
-      * [ ] 🐄 NoteBook类
-        * [x] 🐄 FileTree类 (refactor)
+      * [x] NoteBook类
+        * [x] 重构FileTree类
 * Feature
   * editor
-    * [x] open .md file
-    * [ ] save .md file
+    * [x] read file
+    * [ ] save file
   * [ ] ⚡️ Context Menu (Right-Click-Menu)
   * [ ] ⚡️ Tray
 * Research
