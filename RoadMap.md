@@ -11,7 +11,7 @@
 | ...         | lots of unfinished |
 ## Description
 This roadmap list is currently maintained by Chris Li ([@Bistard](https://github.com/Bistard)), Jody Zhou ([@JodyZ0203](https://github.com/JodyZ0203)), Sherry Li ([@lixiaoru611](https://github.com/lixiaoru611)), Cindy Yang ([@cindy-cyber](https://github.com/cindy-cyber)).
-## Folder Structure (2021.8.19)
+## Folder Structure (2021.8.24)
 ```plaintext
 ├─assets # 静态资源
 ├─base   # 基础代码
