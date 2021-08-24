@@ -43,8 +43,8 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [ ] logService
     * [ ] dialogService
   * [x] fileSystem
-    * [ ] 🐄 local config (.mdnote) 本地文件管理 (类似于.git, .github, .vscode)
-    * [ ] 🐄 NoteBookManager类
+    * [x] local config (.mdnote) 本地文件管理
+    * [x] NoteBookManager类
       * [x] NoteBook类
         * [x] 重构FileTree类
 * Feature
