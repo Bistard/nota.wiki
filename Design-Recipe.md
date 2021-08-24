@@ -45,7 +45,7 @@ class SomeClass {
 
 #### 全局
 
-如果变量, 常数的scope是全局, 推荐如下(不强求):
+如果变量, 常数的scope是全局, 推荐如下(P.S. 不强求) (P.S.S. 不过不要轻易写global):
 
 ```ts
 export const MDNOTE_LOCAL_DIR_NAME = '.mdnote';
@@ -104,9 +104,9 @@ class someClass {
 
 fs.readdir(path, (err, files: string[]) => {
     if (err) {
-	// ...
+		// ...
     }
-    // ...
+	// ...
 }
 ```
 
@@ -141,7 +141,7 @@ interface INoteBook {
     readonly noteBookDir: string;
     readonly firstCreatedDate?: Date;
     readonly fileTree: FileTree;
-    // ...
+	// ...
 }
 ```
 
@@ -200,9 +200,10 @@ class FileNode {
         isFolder: boolean,
         isExpand: boolean
     ) {
-	// ...
+	    // ...
     }
-    // ...
+    
+	// ...
 }
 ```
 
