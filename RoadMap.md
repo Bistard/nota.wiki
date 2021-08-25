@@ -39,9 +39,9 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 * Discussion
 ## 八月 - August
 * Core
-  * [ ] 🚳~~implement MVVM~~ # MVVM一大特色是two-way data binding, 但其全程检测数据变化会影响性能, 因此目前认为不适合所有部件全部按MVVM架构设计.
-  * [x] eventEmitter
-  * [ ] services
+  * 🚳~~implement MVVM~~ # MVVM一大特色是two-way data binding, 但其全程检测数据变化会影响性能, 因此目前认为不适合所有部件全部按MVVM架构设计.
+  * services
+    * [x] eventEmitter
     * [ ] logService
   * fileSystem
     * configSystem 配置系统
@@ -59,7 +59,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * secondary
       * [ ] ⚡️ Context Menu
       * [ ] ⚡️ Tray
-      * [ ] 🐄 custom Context Menu
+      * [ ] custom Context Menu
       * [ ] dialog.ts
 * Research
   * [ ] dependency injection 依赖注入
