@@ -43,7 +43,6 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [x] eventEmitter
   * [ ] services
     * [ ] logService
-    * [ ] dialogService
   * fileSystem
     * configSystem 配置系统
       * [x] global config 软件根目录下的mdnote.config.json
@@ -56,10 +55,12 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * editor
     * [x] read file
     * [ ] save file
-  * others  
-    * [ ] ⚡️ Context Menu
-    * [ ] ⚡️ Tray
-    * [ ] 🐄 custom Context Menu
+  * UI
+    * secondary
+      * [ ] ⚡️ Context Menu
+      * [ ] ⚡️ Tray
+      * [ ] 🐄 custom Context Menu
+      * [ ] dialog.ts
 * Research
   * [ ] dependency injection 依赖注入
   * [x] observer pattern 观察者模式
