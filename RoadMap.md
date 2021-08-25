@@ -43,8 +43,9 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [ ] logService
     * [ ] dialogService
   * [x] fileSystem
-    * [x] local config 笔记目录下的.mdnote/config.json
-    * [ ] 🐄 global config 软件根目录下的config.json
+    * [ ] 🐄 global config 软件根目录下的mdnote.config.json
+    * [ ] 🐄 default config 软件根目录下的config.json 
+    * [ ] 🐄 local config 笔记根目录下的.mdnote/config.json
     * [ ] 🐄 NoteBookManager类 (本地文件管理)
     * [x] NoteBook类
       * [x] 重构FileTree类
