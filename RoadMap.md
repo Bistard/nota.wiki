@@ -11,7 +11,7 @@
 | ...         | lots of unfinished |
 ## Description
 This roadmap list is currently maintained by Chris Li ([@Bistard](https://github.com/Bistard)), Jody Zhou ([@JodyZ0203](https://github.com/JodyZ0203)), Sherry Li ([@lixiaoru611](https://github.com/lixiaoru611)), Cindy Yang ([@cindy-cyber](https://github.com/cindy-cyber)).
-## Folder Structure (2021.8.24)
+## Folder Structure (2021.8.25)
 ```plaintext
 ├─assets # 静态资源
 ├─base   # 基础代码
@@ -19,7 +19,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 │  │  ├─basic          # 基础元件
 │  │  └─secondary      # 复合元件
 │  ├─common        # 公用ts文件
-│  ├─ipc           # IPC相关接口
+│  ├─electron      # electron相关接口
 │  └─node          # nodeJS相关接口
 ├─code   # 主入口
 │  ├─common        # 公用ts文件
