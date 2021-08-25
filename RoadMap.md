@@ -31,6 +31,8 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 ```
 ## 九月 - September
 * Core
+  * fileSystem
+    * noteBookSystem 笔记储存系统
 * Feature
   * [ ] outlineView (使用观察者模式)
 * Research
