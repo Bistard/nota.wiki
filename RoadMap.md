@@ -56,8 +56,10 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * editor
     * [x] read file
     * [ ] save file
-  * [ ] ⚡️ Context Menu (Right-Click-Menu)
-  * [ ] ⚡️ Tray
+  * others  
+    * [ ] ⚡️ Context Menu
+    * [ ] ⚡️ Tray
+    * [ ] 🐄 custom Context Menu
 * Research
   * [ ] dependency injection 依赖注入
   * [x] observer pattern 观察者模式
