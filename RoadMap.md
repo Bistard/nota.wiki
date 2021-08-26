@@ -60,9 +60,9 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [ ] save file
   * UI
     * secondary
-      * [ ] ⚡️ Context Menu
+      * [X] Context Menu
       * [ ] ⚡️ Tray
-      * [ ] custom Context Menu
+      * [ ] ⚡️ custom Context Menu
       * [ ] dialog.ts
     * browser
       * [ ] 🐄 titleBar重构UI
