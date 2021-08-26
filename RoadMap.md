@@ -42,7 +42,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [ ] [性能检测](https://www.electronjs.org/docs/tutorial/performance) (通过chrome devtool或者chrome tracing去分析哪一步可以分析)
 ## 八月 - August
 * Core
-  * 🚳~~implement MVVM~~ # MVVM一大特色是two-way data binding, 但其全程检测数据变化会影响性能, 因此目前认为不适合所有部件全部按MVVM架构设计.
+  * 🚳 ~~implement MVVM~~ # MVVM一大特色是two-way data binding, 但其全程检测数据变化会影响性能, 因此目前认为不适合所有部件全部按MVVM架构设计.
   * services
     * [x] eventEmitter
     * [ ] logService
@@ -64,10 +64,13 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
       * [ ] ⚡️ Tray
       * [ ] custom Context Menu
       * [ ] dialog.ts
+    * browser
+      * [ ] 🐄 titleBar重构UI
+      * [ ] 🐄 toolBar重构UI
 * Research
   * [ ] 🐄 dependency injection 依赖注入
   * [x] observer pattern 观察者模式
-  * [ ] 🐄 dispose pattern dispose模式
+  * [ ] dispose pattern dispose模式
 * Discussion
-  * [ ] tabBar design
-  * [ ] 🐄 UI基调
+  * 🚳 tabBar design
+  * [x] editor上半部分UI基调
