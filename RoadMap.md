@@ -33,10 +33,13 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 * Core
   * fileSystem
     * noteBookSystem 笔记储存系统
+      * [ ] MVVM
 * Feature
   * [ ] outlineView (使用观察者模式)
 * Research
 * Discussion
+* Test
+  * [ ] [性能检测](https://www.electronjs.org/docs/tutorial/performance) (通过chrome devtool或者chrome tracing去分析哪一步可以分析)
 ## 八月 - August
 * Core
   * 🚳~~implement MVVM~~ # MVVM一大特色是two-way data binding, 但其全程检测数据变化会影响性能, 因此目前认为不适合所有部件全部按MVVM架构设计.
