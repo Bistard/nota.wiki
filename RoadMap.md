@@ -67,7 +67,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * browser
       * [ ] 🚳 toolBar重构UI
 * Research
-  * [ ] 🐄 dependency injection 依赖注入
+  * [ ] 🐄 dependency injection 依赖注入 (IoC Inverse of Control)
   * [x] observer pattern 观察者模式
   * [ ] dispose pattern dispose模式
 * Discussion
