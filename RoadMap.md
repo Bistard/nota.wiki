@@ -65,8 +65,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
       * [ ] ⚡️ custom Context Menu
       * [ ] dialog.ts
     * browser
-      * [ ] 🐄 titleBar重构UI
-      * [ ] 🐄 toolBar重构UI
+      * [ ] 🚳 toolBar重构UI
 * Research
   * [ ] 🐄 dependency injection 依赖注入
   * [x] observer pattern 观察者模式
