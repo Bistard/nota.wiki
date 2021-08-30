@@ -11,7 +11,7 @@
 | ...         | lots of unfinished |
 ## Description
 This roadmap list is currently maintained by Chris Li ([@Bistard](https://github.com/Bistard)), Jody Zhou ([@JodyZ0203](https://github.com/JodyZ0203)), Sherry Li ([@lixiaoru611](https://github.com/lixiaoru611)), Cindy Yang ([@cindy-cyber](https://github.com/cindy-cyber)).
-## Folder Structure (2021.8.25)
+## Folder Structure (2021.8.30)
 ```plaintext
 ├─assets # 静态资源
 ├─base   # 基础代码
@@ -23,10 +23,13 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 │  └─node          # nodeJS相关接口
 ├─code   # 主入口
 │  ├─common        # 公用ts文件
+│  │  ├─model          # model数据
+│  │  ├─service        # 公用服务类
+│  │  └─viewModel      # viewModel类
 │  ├─electron-main # electron主入口
 │  └─workbench     # 渲染模块主入口
 │      ├─browser       # 组件类
-│      └─service       # 服务类
+│      └─service       # 渲染进程服务类
 └─styles # css文件
 ```
 ## 九月 - September
@@ -39,7 +42,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 * Research
 * Discussion
 * Test
-  * [ ] [性能检测](https://www.electronjs.org/docs/tutorial/performance) (通过chrome devtool或者chrome tracing去分析哪一步可以分析)
+  * [ ] [性能检测](https://www.electronjs.org/docs/tutorial/performance) (通过chrome devtool或者chrome tracing去分析哪一步可以优化)
 ## 八月 - August
 * Core
   * 🚳 ~~implement MVVM~~ # MVVM一大特色是two-way data binding, 但其全程检测数据变化会影响性能, 因此目前认为不适合所有部件全部按MVVM架构设计.
