@@ -34,12 +34,18 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 ```
 ## 九月 - September
 * Core
+  * Services
+    * [ ] 🐄 Dependency Injection Service (依赖注入系统)
+    * [ ] logService
   * fileSystem
     * noteBookSystem 笔记储存系统
       * [ ] MVVM
 * Feature
   * [ ] outlineView (使用观察者模式)
 * Research
+  * [x] idle-until-urgent 模式
+    * [ ] 🐄 requestIdleCallback()
+  * [ ] dispose pattern dispose模式
 * Discussion
 * Test
   * [ ] [性能检测](https://www.electronjs.org/docs/tutorial/performance) (通过chrome devtool或者chrome tracing去分析哪一步可以优化)
@@ -48,7 +54,6 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * 🚳 ~~implement MVVM~~ # MVVM一大特色是two-way data binding, 但其全程检测数据变化会影响性能, 因此目前认为不适合所有部件全部按MVVM架构设计.
   * services
     * [x] eventEmitter
-    * [ ] logService
   * fileSystem
     * configSystem 配置系统
       * [x] global config 软件根目录下的mdnote.config.json
@@ -60,19 +65,14 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 * Feature
   * editor
     * [x] read file
-    * [ ] save file
   * UI
     * secondary
       * [X] Context Menu
       * [ ] ⚡️ Tray
       * [ ] ⚡️ custom Context Menu
-      * [ ] dialog.ts
-    * browser
-      * [ ] 🚳 toolBar重构UI
 * Research
-  * [ ] 🐄 dependency injection 依赖注入 (IoC Inversion of Control)
+  * [x] dependency injection 依赖注入 (IoC Inversion of Control)
   * [x] observer pattern 观察者模式
-  * [ ] dispose pattern dispose模式
 * Discussion
   * 🚳 tabBar design
   * [x] editor上半部分UI基调
