@@ -6,7 +6,7 @@
 | 🐄          | on-going (Chris)|
 | ⚡️          | on-going (Jody) |
 | ❓          | on-going (Sherry) |
-| ❓          | on-going (Cindy) |
+| ⛄         | on-going (Cindy) |
 | 🚳          | not for now |
 | ...         | lots of unfinished |
 ## Description
