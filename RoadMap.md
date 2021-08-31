@@ -35,17 +35,19 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 ## 九月 - September
 * Core
   * Services
-    * [ ] 🐄 Dependency Injection Service (依赖注入系统)
+    * [x] Dependency Injection Service (依赖注入系统)
+      * [ ] 🐄 Testing and Improving
     * [ ] logService
   * fileSystem
     * noteBookSystem 笔记储存系统
       * [ ] MVVM
 * Feature
   * [ ] outlineView (使用观察者模式)
+  * [ ] tabBar functionality
 * Research
   * [x] idle-until-urgent 模式
-    * [ ] 🐄 requestIdleCallback()
-  * [ ] dispose pattern dispose模式
+    * [x] requestIdleCallback()
+  * [ ] dispose 模式
 * Discussion
 * Test
   * [ ] [性能检测](https://www.electronjs.org/docs/tutorial/performance) (通过chrome devtool或者chrome tracing去分析哪一步可以优化)
