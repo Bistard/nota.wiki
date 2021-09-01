@@ -38,6 +38,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [x] Dependency Injection Service (依赖注入系统)
       * [ ] 🐄 Testing and Improving
     * [ ] logService
+    * [ ] 🐄 componentService
   * fileSystem
     * noteBookSystem 笔记储存系统
       * [ ] MVVM
