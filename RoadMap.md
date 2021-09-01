@@ -42,6 +42,8 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [ ] layoutService
     * [ ] 🐄 componentService
     * [ ] fileService
+    * [ ] keyboardService
+      * [ ] shortcutService
   * fileSystem
     * noteBookSystem 笔记储存系统
       * [ ] MVVM
