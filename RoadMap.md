@@ -37,7 +37,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * Services
     * [x] Dependency Injection Service (依赖注入系统)
       * [ ] 🐄 Testing and Improving
-    * [ ] logService
+    * [ ] ⛄ logService
     * [ ] themeService
     * [ ] layoutService
     * [ ] 🐄 componentService
