@@ -27,9 +27,9 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 │  │  ├─service        # 公用服务类
 │  │  └─viewModel      # viewModel类
 │  ├─electron-main # electron主入口
-│  └─workbench     # 渲染模块主入口
-│      ├─browser       # 组件类
-│      └─service       # 渲染进程服务类
+│  └─browser       # 渲染模块主入口
+│      ├─service       # 渲染进程服务类
+│      └─workbench     # 工作区
 └─styles # css文件
 ```
 ## 九月 - September
