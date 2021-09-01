@@ -50,7 +50,10 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [x] idle-until-urgent 模式
     * [x] requestIdleCallback()
   * [ ] dispose 模式
-  * how vscode does read/write file (fileService.ts)
+  * vscode源码阅读
+    * [ ] fileService.ts
+    * [ ] layoutService.ts
+    * [ ] Emitter类
 * Discussion
 * Test
   * [ ] [性能检测](https://www.electronjs.org/docs/tutorial/performance) (通过chrome devtool或者chrome tracing去分析哪一步可以优化)
