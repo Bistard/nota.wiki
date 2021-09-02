@@ -40,6 +40,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [ ] ⛄ logService
     * [ ] themeService
     * [ ] layoutService
+    * [x] contextMenuService
     * [ ] 🐄 componentService
     * [ ] fileService
     * [ ] keyboardService
