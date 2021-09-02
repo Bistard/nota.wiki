@@ -51,6 +51,9 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 * Feature
   * [ ] outlineView (使用观察者模式)
   * [ ] tabBar functionality
+  * UI
+    * secondary
+      * [ ] ⚡️ custom Context Menu
 * Research
   * [x] idle-until-urgent 模式
     * [x] requestIdleCallback()
@@ -81,8 +84,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * UI
     * secondary
       * [X] Context Menu
-      * [ ] ⚡️ Tray
-      * [ ] ⚡️ custom Context Menu
+      * [ ] ⚡️ custom Context Menu (ongoing)
 * Research
   * [x] dependency injection 依赖注入 (IoC Inversion of Control)
   * [x] observer pattern 观察者模式
