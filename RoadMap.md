@@ -39,7 +39,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
       * [ ] 🐄 Testing and Improving (系统还不稳定, 但是可以运行)
     * [ ] ⛄ logService
     * [ ] ⚡️ themeService
-    * [ ] configService && globalConfigService
+    * [ ] 🐄 configService && globalConfigService
     * [ ] layoutService
     * [x] contextMenuService
     * [x] componentService
@@ -55,6 +55,8 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * UI
     * secondary
       * [ ] ⚡️ custom Context Menu
+    * Component
+      * [ ] 🐄 TabBarComponent (重构)
 * Research
   * [x] idle-until-urgent 模式
     * [x] requestIdleCallback()
