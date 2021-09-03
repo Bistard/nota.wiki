@@ -56,15 +56,16 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * secondary
       * [ ] ⚡️ custom Context Menu
     * Component
-      * [ ] 🐄 TabBarComponent (重构)
+      * [x] TabBarComponent (重构)
+        * [ ] 🐄 style
 * Research
   * [x] idle-until-urgent 模式
     * [x] requestIdleCallback()
   * [ ] dispose 模式
   * vscode源码阅读
-    * [ ] fileService.ts
+    * [ ] 🐄 fileService.ts
     * [ ] layoutService.ts
-    * [ ] Emitter类
+    * [ ] 🐄 Emitter类
 * Discussion
 * Test
   * [ ] [性能检测](https://www.electronjs.org/docs/tutorial/performance) (通过chrome devtool或者chrome tracing去分析哪一步可以优化)
