@@ -51,13 +51,13 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
       * [ ] MVVM (model-view-viewModel框架)
 * Feature
   * [ ] outlineView (使用观察者模式)
-  * [ ] tabBar functionality
+  * Component
+    * [x] TabBarComponent (重构）
   * UI
     * secondary
       * [ ] ⚡️ custom Context Menu
     * Component
-      * [x] TabBarComponent (重构)
-        * [ ] 🐄 style
+      * [ ] 🐄 tabBar new UI
 * Research
   * [x] idle-until-urgent 模式
     * [x] requestIdleCallback()
