@@ -18,12 +18,12 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 │  ├─browser       # 通用元件
 │  │  ├─basic          # 基础元件
 │  │  └─secondary      # 复合元件
-│  ├─common        # 公用ts文件
+│  ├─common        # 公用接口
 │  ├─electron      # electron相关接口
 │  └─node          # nodeJS相关接口
 ├─code   # 主入口
 │  ├─common        # 公用ts文件
-│  │  ├─model          # model数据
+│  │  ├─model          # model类
 │  │  ├─service        # 公用服务类
 │  │  └─viewModel      # viewModel类
 │  ├─electron-main # electron主入口
