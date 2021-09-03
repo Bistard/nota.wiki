@@ -39,7 +39,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
       * [ ] 🐄 Testing and Improving (系统还不稳定, 但是可以运行)
     * [ ] ⛄ logService
     * [ ] ⚡️ themeService
-    * [ ] 🐄 configService && globalConfigService
+    * [x] configService && globalConfigService
     * [ ] layoutService
     * [x] contextMenuService
     * [x] componentService
