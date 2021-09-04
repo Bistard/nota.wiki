@@ -57,7 +57,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * secondary
       * [ ] ⚡️ custom Context Menu
     * Component
-      * [ ] 🐄 tabBar new UI
+      * [x] tabBar new UI
 * Research
   * [x] idle-until-urgent 模式
     * [x] requestIdleCallback()
