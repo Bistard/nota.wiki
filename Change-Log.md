@@ -1,10 +1,10 @@
 ## SEPTEMBER - 2021
-### 9.5 changeLog
+### 9.5 
 rename: file.ts to io.ts
 
 ---
 
-### 9.4 changeLog
+### 9.4
 
 #7. fix: 重命名`notebookManger.ts`为`notebookManager.ts`.
 
