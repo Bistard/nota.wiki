@@ -1,6 +1,11 @@
 ## SEPTEMBER - 2021
-### 9.5 
-rename: file.ts to io.ts
+### 9.6
+
+#3. register `NoteBookManager` as `NoteBookManagerService` into DI
+
+#2. register `InstantiationService` into DI
+
+#1. rename: file.ts to io.ts
 
 ---
 
