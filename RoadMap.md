@@ -36,6 +36,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 * Core
   * Services
     * [x] Dependency Injection Service (依赖注入系统)
+      * [x] registerSingleton
       * [ ] 🐄 Testing and Improving (系统还不稳定, 但是可以运行)
     * [ ] ⛄ logService
     * [ ] ⚡️ themeService
