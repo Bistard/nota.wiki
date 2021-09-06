@@ -12,7 +12,9 @@ rename: file.ts to io.ts
 
 ![image](https://user-images.githubusercontent.com/38385498/132118991-e71c7efb-d0c2-4c84-bb92-c9df0b8a08a2.png)
 
-#5. `component.ts`中，IComponent接口现在开放了`contentArea: HTMLElement | undefined`和`readonly componentMap: Map<string, Component>`.
+#5. `component.ts`中，IComponent接口现在开放了:
+* `contentArea: HTMLElement | undefined;`
+* `readonly componentMap: Map<string, Component>;`
 
 #4. improve: `actionBarContextMenu.ts`减少了document.getElementById()的使用次数
 
