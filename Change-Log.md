@@ -5,7 +5,7 @@
 
 #2. register `InstantiationService` into DI
 
-#1. rename: file.ts to io.ts
+#1. rename: `file.ts` to `io.ts`
 
 ---
 
