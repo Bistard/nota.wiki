@@ -49,7 +49,10 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
       * [ ] shortcutService
   * fileSystem
     * noteBookSystem 笔记储存系统
-      * [ ] MVVM (model-view-viewModel框架)
+      * [ ] 🐄 refactor: FileTree -> FileNode
+  * textModel
+    * [ ] 🐄 initialization
+    * [ ] 🐄 MVVM (model-view-viewModel框架)
 * Feature
   * [ ] outlineView (使用观察者模式)
   * Component
@@ -65,6 +68,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [ ] dispose 模式
   * vscode源码阅读
     * [ ] 🐄 fileService.ts
+    * [ ] 🐄 textModel.ts
     * [ ] layoutService.ts
     * [ ] ⚡️ Event类和Emitter类
   * 数据结构
