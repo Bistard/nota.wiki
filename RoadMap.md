@@ -66,7 +66,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * vscode源码阅读
     * [ ] 🐄 fileService.ts
     * [ ] layoutService.ts
-    * [ ] Event类和Emitter类
+    * [ ] ⚡️ Event类和Emitter类
   * 数据结构
     * [ ] 🐄 Piece Table
 * Discussion
