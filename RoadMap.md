@@ -45,14 +45,14 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [x] contextMenuService
     * [x] componentService
     * [ ] 🐄 fileService
+      * [ ] 🐄 stream && buffer
     * [ ] keyboardService
       * [ ] shortcutService
-  * fileSystem
-    * noteBookSystem 笔记储存系统
-      * [ ] 🐄 refactor: FileTree -> FileNode
+  * noteBookSystem 笔记储存系统
+    * [ ] refactor: FileTree -> FileNode
   * textModel
-    * [ ] 🐄 initialization
-    * [ ] 🐄 MVVM (model-view-viewModel框架)
+    * [ ] initialization
+    * [ ] MVVM (model-view-viewModel框架)
 * Feature
   * [ ] outlineView (使用观察者模式)
   * Component
@@ -67,12 +67,12 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [x] requestIdleCallback()
   * [ ] dispose 模式
   * vscode源码阅读
-    * [ ] 🐄 fileService.ts
-    * [ ] 🐄 textModel.ts
+    * [ ] 🐄 fileService.ts && buffer.ts && stream.ts
+    * [ ] textModel.ts
     * [ ] layoutService.ts
     * [ ] ⚡️ Event类和Emitter类
   * 数据结构
-    * [ ] 🐄 Piece Table
+    * [ ] Piece Table
 * Discussion
 * Test
   * [ ] [性能检测](https://www.electronjs.org/docs/tutorial/performance) (通过chrome devtool或者chrome tracing去分析哪一步可以优化)
