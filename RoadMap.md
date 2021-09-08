@@ -48,6 +48,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
       * [ ] 🐄 stream && buffer
     * [ ] keyboardService
       * [ ] shortcutService
+    * [ ] languageService
   * noteBookSystem 笔记储存系统
     * [ ] refactor: FileTree -> FileNode
   * textModel
