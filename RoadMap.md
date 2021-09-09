@@ -41,7 +41,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [ ] ⛄ logService
     * [ ] ⚡️ themeService
     * [x] configService && globalConfigService
-      * [ ] isolate both services from NoteBookManagerService
+      * [ ] 🐄 isolate both services from NoteBookManagerService
     * [ ] layoutService
     * [x] contextMenuService
     * [x] componentService
