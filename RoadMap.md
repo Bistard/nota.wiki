@@ -41,12 +41,13 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [ ] ⛄ logService
     * [ ] ⚡️ themeService
     * [x] configService && globalConfigService
-      * [ ] 🐄 isolate both services from NoteBookManagerService
+      * [ ] 🐄 isolate both from NoteBookManagerService
     * [ ] layoutService
     * [x] contextMenuService
     * [x] componentService
     * [ ] 🐄 fileService
       * [ ] 🐄 stream && buffer
+        * [x] init URI
     * [ ] keyboardService
       * [ ] shortcutService
     * [ ] languageService
@@ -70,6 +71,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [ ] dispose 模式
   * vscode源码阅读
     * [ ] 🐄 fileService.ts && buffer.ts && stream.ts
+    * [ ] 🐄 storageService.ts
     * [ ] textModel.ts
     * [ ] layoutService.ts
     * [ ] ⚡️ Event类和Emitter类
