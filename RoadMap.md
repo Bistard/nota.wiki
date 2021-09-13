@@ -71,7 +71,8 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [ ] dispose 模式
   * vscode源码阅读
     * [ ] 🐄 fileService.ts && buffer.ts && stream.ts
-    * [ ] 🐄 storageService.ts
+    * [ ] storageService.ts
+    * [ ] storageService.ts
     * [ ] textModel.ts
     * [ ] layoutService.ts
     * [ ] ⚡️ Event类和Emitter类
