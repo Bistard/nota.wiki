@@ -47,6 +47,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [x] componentService
     * [x] unitTestService
       * [ ] 🐄 refactor (more elegant print message (with logService))
+    * [ ] markdownFileService
     * [ ] 🐄 fileService
       * [ ] 🐄 diskFileSystemProvider
       * [ ] 🐄 stream && buffer
