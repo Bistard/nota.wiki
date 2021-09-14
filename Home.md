@@ -2,7 +2,7 @@ Welcome to the MarkdownNote wiki!
 
 **项目使用语言**: TypeScript为主
 
-**现有代码行数**: 6k+ (2021.9.8)
+**现有代码行数**: 8k+ (2021.9.14)
 
 **涉及到的技术**: Electron, JQuery (逐渐从项目中剔除), nodeJS, typescript, javascript, html, css, webpack (我们的理念是能不能现有的框架就不用, 我们徒手造)
 
