@@ -36,7 +36,15 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 * Doc
   * UML
     * [ ] TBD
-
+* Core
+  * [x] Unit-Testing-System (using `mocha`)
+  * [ ] Dispose Pattern Implementation
+  * Services
+    * [ ] markdownFileService
+    * [ ] 🐄 fileService
+      * [ ] 🐄 diskFileSystemProvider
+      * [x] stream
+      * [x] buffer
 ## 九月 - September
 * Core
   * Services
@@ -51,13 +59,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [x] contextMenuService
     * [x] componentService
     * [x] unitTestService
-      * [ ] 🐄 refactor (more elegant print message (with logService))
-    * [ ] markdownFileService
-    * [ ] 🐄 fileService
-      * [ ] 🐄 diskFileSystemProvider
-      * [ ] 🐄 stream && buffer
       * [x] support uri
-      * [ ] unit test
     * [ ] keyboardService
       * [ ] shortcutService
     * [ ] languageService
@@ -78,7 +80,6 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 * Research
   * [x] idle-until-urgent 模式
     * [x] requestIdleCallback()
-  * [ ] dispose 模式
   * vscode源码阅读
     * [x] fileService.ts && buffer.ts && stream.ts
     * [ ] storageService.ts
@@ -114,6 +115,5 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [x] dependency injection 依赖注入 (IoC Inversion of Control)
   * [x] observer pattern 观察者模式
 * Discussion
-  * 🚳 tabBar design
   * [x] editor上半部分UI基调
 ## 七月 - July
