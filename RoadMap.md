@@ -36,6 +36,10 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 * Doc
   * UML
     * [ ] TBD
+* Research
+  * vscode源码
+    * [x] fileService related code
+    * [ ] ⚡️eventEmitter
 * Unit Test
   * [x] uri
   * [x] buffer
@@ -48,6 +52,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [ ] Dispose Pattern Implementation
   * Services
     * [ ] markdownFileService
+    * [ ] ⛄ logService
     * [ ] 🐄 fileService
       * [x] diskFileSystemProvider (reading)
       * [ ] 🐄 diskFileSystemProvider (writing)
@@ -55,15 +60,14 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
       * [x] buffer
       * [ ] simplify URI functionality
 * UI
-  * [ ] ...
+  * Secondary
+    * [ ] ⚡️custom context menu
 ## 九月 - September
 * Core
   * Services
     * [x] Dependency Injection Service (依赖注入系统)
       * [x] registerSingleton
-      * [ ] 🐄 Testing and Improving (系统还不稳定, 但是可以运行)
-    * [ ] ⛄ logService
-    * [ ] ⚡️ themeService
+    * [ ] ⚡️themeService
     * [x] configService && globalConfigService
       * [x] isolate both from NoteBookManagerService
     * [ ] layoutService
@@ -84,8 +88,6 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * Component
     * [x] TabBarComponent (重构）
   * UI
-    * secondary
-      * [ ] ⚡️ custom Context Menu
     * Component
       * [x] tabBar new UI
 * Research
@@ -96,7 +98,6 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [ ] storageService.ts
     * [ ] textModel.ts
     * [ ] layoutService.ts
-    * [ ] ⚡️ Event类和Emitter类
   * 数据结构
     * [ ] Piece Table
 * Discussion
@@ -121,7 +122,6 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * UI
     * secondary
       * [X] Context Menu
-      * [ ] ⚡️ custom Context Menu (ongoing)
 * Research
   * [x] dependency injection 依赖注入 (IoC Inversion of Control)
   * [x] observer pattern 观察者模式
