@@ -36,6 +36,13 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 * Doc
   * UML
     * [ ] TBD
+* Unit Test
+  * [x] uri
+  * [x] buffer
+  * [x] stream
+  * [ ] 🐄fileService
+  * [ ] 🐄instantiationService
+  * [ ] eventEmitter
 * Core
   * [x] Unit-Testing-System (using `mocha`)
   * [ ] Dispose Pattern Implementation
