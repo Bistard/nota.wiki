@@ -11,7 +11,7 @@
 | ...         | lots of unfinished |
 ## Description
 This roadmap list is currently maintained by Chris Li ([@Bistard](https://github.com/Bistard)), Jody Zhou ([@JodyZ0203](https://github.com/JodyZ0203)), Sherry Li ([@lixiaoru611](https://github.com/lixiaoru611)), Cindy Yang ([@cindy-cyber](https://github.com/cindy-cyber)).
-## Folder Structure (2021.9.01)
+## Folder Structure (2021.12.25)
 ```plaintext
 ├─assets # 静态资源
 ├─base   # 基础代码
@@ -33,7 +33,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 ├─styles # css文件
 └─test   # 测试文件
 ```
-## 十二月 - December
+## 十二月 - December - 2021
 * Doc
   * UML
     * [ ] TBD
@@ -69,7 +69,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 * UI
   * Secondary
     * [ ] ⚡️custom context menu
-## 九月 - September
+## 九月 - September - 2021
 * Core
   * Services
     * [x] Dependency Injection Service (依赖注入系统)
@@ -110,7 +110,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 * Discussion
 * Test
   * [ ] [性能检测](https://www.electronjs.org/docs/tutorial/performance) (通过chrome devtool或者chrome tracing去分析哪一步可以优化)
-## 八月 - August
+## 八月 - August - 2021
 * Core
   * 🚳 ~~implement MVVM~~ # MVVM一大特色是two-way data binding, 但其全程检测数据变化会影响性能, 因此目前认为不适合所有部件全部按MVVM架构设计.
   * services
@@ -134,4 +134,4 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [x] observer pattern 观察者模式
 * Discussion
   * [x] editor上半部分UI基调
-## 七月 - July
+## 七月 - July - 2021
