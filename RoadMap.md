@@ -30,7 +30,8 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 │  └─browser       # 渲染模块主入口
 │      ├─service       # 渲染进程服务类
 │      └─workbench     # 工作区
-└─styles # css文件
+├─styles # css文件
+└─test   # 测试文件
 ```
 ## 十二月 - December
 * Doc
