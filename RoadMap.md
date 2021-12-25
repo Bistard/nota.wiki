@@ -55,7 +55,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [ ] ⛄ logService
     * [ ] 🐄 fileService
       * [x] diskFileSystemProvider (reading)
-      * [ ] 🐄 diskFileSystemProvider (writing)
+      * [x] diskFileSystemProvider (writing)
       * [x] stream
         * [ ] highWaterMark?
       * [x] buffer
