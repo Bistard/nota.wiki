@@ -57,6 +57,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
       * [x] diskFileSystemProvider (reading)
       * [ ] 🐄 diskFileSystemProvider (writing)
       * [x] stream
+        * [ ] highWaterMark?
       * [x] buffer
       * [ ] simplify URI functionality
 * UI
