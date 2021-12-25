@@ -52,6 +52,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
       * [ ] 🐄 diskFileSystemProvider
       * [x] stream
       * [x] buffer
+      * [ ] simplify URI functionality
 ## 九月 - September
 * Core
   * Services
