@@ -42,7 +42,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [x] stream
   * [ ] 🐄fileService
   * [ ] 🐄instantiationService
-  * [ ] eventEmitter
+  * [ ] ⚡️eventEmitter
 * Core
   * [x] Unit-Testing-System (using `mocha`)
   * [ ] Dispose Pattern Implementation
