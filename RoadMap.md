@@ -49,7 +49,8 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * Services
     * [ ] markdownFileService
     * [ ] 🐄 fileService
-      * [ ] 🐄 diskFileSystemProvider
+      * [x] diskFileSystemProvider (reading)
+      * [ ] 🐄 diskFileSystemProvider (writing)
       * [x] stream
       * [x] buffer
       * [ ] simplify URI functionality
