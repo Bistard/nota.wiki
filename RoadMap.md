@@ -45,7 +45,9 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [x] buffer
   * [x] stream
   * [ ] 🐄fileService
-  * [ ] 🐄instantiationService
+    * [ ] read
+    * [ ] write
+  * [ ] instantiationService
   * [ ] ⚡️eventEmitter
 * Core
   * [x] Unit-Testing-System (using `mocha`)
@@ -54,8 +56,11 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [ ] markdownFileService
     * [ ] ⛄ logService
     * [ ] 🐄 fileService
-      * [x] diskFileSystemProvider (reading)
-      * [x] diskFileSystemProvider (writing)
+      * [ ] new events (relies on new eventEmitter)
+      * provider
+        * [x] diskFileSystemProvider
+          * [x] unbuffered read/write
+          * [x] open/read/write/close in low level file operations
       * [x] stream
         * [ ] highWaterMark?
       * [x] buffer
