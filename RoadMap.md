@@ -65,7 +65,8 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
           * [x] open/read/write/close in low level file operations
           * [ ] others...
       * [x] stream
-        * [ ] highWaterMark?
+        * [ ] 🚳highWaterMark?
+        * [ ] 🚳readableBufferedStream?
       * [x] buffer
       * [ ] simplify URI functionality
 * UI
