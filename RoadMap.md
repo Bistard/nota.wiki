@@ -45,9 +45,10 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [x] uri
   * [x] buffer
   * [x] stream
-  * [ ] 🐄fileService
-    * [ ] read
-    * [ ] write
+  * [x] fileService
+    * [x] read
+    * [x] write
+    * [ ] others...
   * [ ] instantiationService
   * [ ] ⚡️eventEmitter
 * Core
@@ -57,11 +58,12 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [ ] markdownFileService
     * [ ] ⛄ logService
     * [ ] 🐄 fileService
-      * [ ] new events (relies on new eventEmitter)
+      * [ ] new events (relies on the new eventEmitter)
       * provider
         * [x] diskFileSystemProvider
           * [x] unbuffered read/write
           * [x] open/read/write/close in low level file operations
+          * [ ] others...
       * [x] stream
         * [ ] highWaterMark?
       * [x] buffer
@@ -70,7 +72,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * Secondary
     * [ ] ⚡️custom context menu
 * Utility
-  * [ ] 🐄path.ts
+  * [x] path.ts
 ## 九月 - September - 2021
 * Core
   * Services
