@@ -57,13 +57,14 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * Services
     * [ ] markdownFileService
     * [ ] ⛄ logService
+    * [ ] markdownService
     * [ ] 🐄 fileService
       * [ ] new events (relies on the new eventEmitter)
       * provider
         * [x] diskFileSystemProvider
           * [x] unbuffered read/write
           * [x] open/read/write/close in low level file operations
-          * [ ] others...
+          * [x] rename/move/copy/delete operations
       * [x] stream
         * [ ] 🚳highWaterMark?
         * [ ] 🚳readableBufferedStream?
