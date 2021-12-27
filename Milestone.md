@@ -51,9 +51,10 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [ ] others...
   * [ ] instantiationService
   * [ ] ⚡️eventEmitter
+  * [x] Disposable
 * Core
   * [x] Unit-Testing-System (using `mocha`)
-  * [ ] Dispose Pattern Implementation
+  * [x] Dispose Pattern Implementation
   * Services
     * [ ] markdownFileService
     * [ ] ⛄ logService
