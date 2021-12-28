@@ -36,7 +36,8 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 ## 十二月 - December - 2021
 * Doc
   * UML
-    * [ ] TBD
+    * [ ] dispose
+    * [ ] fileService (stream & buffer)
 * Research
   * vscode源码
     * [x] fileService related code
