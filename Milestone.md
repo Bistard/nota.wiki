@@ -41,27 +41,29 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 * Research
   * vscode源码
     * [x] fileService related code
-    * [x] ⚡️eventEmitter
+    * [x] eventEmitter
 * Unit Test
   * [x] uri
   * [x] buffer
   * [x] stream
   * [x] fileService
-    * [x] read
-    * [x] write
+    * [x] read/write
     * [ ] others...
+  * [ ] diskFileSystemProvider
   * [ ] instantiationService
-  * [x] ⚡️eventEmitter
+  * [ ] list
+  * [x] eventEmitter
   * [x] Disposable
 * Core
+  * [x] brand new event emitter system
   * [x] Unit-Testing-System (using `mocha`)
   * [x] Dispose Pattern Implementation
   * Services
     * [ ] markdownFileService
-    * [ ] ⛄ logService
+    * [ ] ⛄logService
     * [ ] markdownService
-    * [ ] 🐄 fileService
-      * [ ] new events (relies on the new eventEmitter)
+    * [x] fileService
+      * [ ] 🐄new events (relies on the new eventEmitter)
       * provider
         * [x] diskFileSystemProvider
           * [x] unbuffered read/write
@@ -72,6 +74,9 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
         * [ ] 🚳readableBufferedStream?
       * [x] buffer
       * [ ] simplify URI functionality
+* common
+  * data structure
+    * [x] list
 * UI
   * Secondary
     * [ ] ⚡️custom context menu
