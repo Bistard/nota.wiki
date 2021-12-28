@@ -41,7 +41,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 * Research
   * vscode源码
     * [x] fileService related code
-    * [ ] ⚡️eventEmitter
+    * [x] ⚡️eventEmitter
 * Unit Test
   * [x] uri
   * [x] buffer
@@ -51,7 +51,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [x] write
     * [ ] others...
   * [ ] instantiationService
-  * [ ] ⚡️eventEmitter
+  * [x] ⚡️eventEmitter
   * [x] Disposable
 * Core
   * [x] Unit-Testing-System (using `mocha`)
