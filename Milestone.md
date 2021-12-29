@@ -51,7 +51,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [ ] others...
   * [ ] diskFileSystemProvider
   * [ ] instantiationService
-  * [ ] list
+  * [x] list
   * [x] eventEmitter
   * [x] Disposable
 * Core
@@ -73,7 +73,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
         * [ ] 🚳highWaterMark?
         * [ ] 🚳readableBufferedStream?
       * [x] buffer
-      * [ ] simplify URI functionality
+      * [ ] 🚳simplify URI functionality?
 * common
   * data structure
     * [x] list
