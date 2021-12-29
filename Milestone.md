@@ -32,6 +32,12 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 ├─styles # css文件
 └─test   # 测试文件
 ```
+## 一月 - January - 2022
+* UI
+  * Component
+    * [ ] 🐄action bar redesign
+    * [ ] markdown redesign
+      * [ ] ⚡testing milkdown
 ## 十二月 - December - 2021
 * Doc
   * UML
@@ -47,9 +53,9 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [x] stream
   * [x] fileService
     * [x] read/write
-    * [ ] others...
-  * [ ] diskFileSystemProvider
-  * [ ] instantiationService
+    * [ ] 🐄others...
+  * [ ] 🐄diskFileSystemProvider
+  * [ ] 🐄instantiationService
   * [x] list
   * [x] eventEmitter
   * [x] Disposable
