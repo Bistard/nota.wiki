@@ -38,6 +38,9 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [ ] 🐄action bar redesign
     * [ ] markdown redesign
       * [ ] ⚡testing milkdown
+* Core
+  * Services
+    * [ ] 🐄layoutService
 ## 十二月 - December - 2021
 * Doc
   * UML
@@ -95,7 +98,6 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [ ] ⚡️themeService
     * [x] configService && globalConfigService
       * [x] isolate both from NoteBookManagerService
-    * [ ] layoutService
     * [x] contextMenuService
     * [x] componentService
     * [x] unitTestService
