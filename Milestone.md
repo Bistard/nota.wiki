@@ -41,6 +41,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 * Core
   * Services
     * [ ] 🐄layoutService
+    * [ ] 🐄configService refactor
 ## 十二月 - December - 2021
 * Doc
   * UML
