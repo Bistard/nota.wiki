@@ -5,12 +5,11 @@
 | checkmark   | completed   |
 | 🐄          | on-going (Chris)|
 | ⚡️          | on-going (Jody) |
-| ❓          | on-going (Sherry) |
 | ⛄         | on-going (Cindy) |
 | 🚳          | not for now |
 | ...         | lots of unfinished |
 ## Description
-This roadmap list is currently maintained by Chris Li ([@Bistard](https://github.com/Bistard)), Jody Zhou ([@JodyZ0203](https://github.com/JodyZ0203)), Sherry Li ([@lixiaoru611](https://github.com/lixiaoru611)), Cindy Yang ([@cindy-cyber](https://github.com/cindy-cyber)).
+This roadmap list is currently maintained by Chris Li ([@Bistard](https://github.com/Bistard)), Jody Zhou ([@JodyZ0203](https://github.com/JodyZ0203)), Cindy Yang ([@cindy-cyber](https://github.com/cindy-cyber)).
 ## Folder Structure (2021.12.25)
 ```plaintext
 ├─assets # 静态资源
