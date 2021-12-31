@@ -38,6 +38,12 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [ ] storageService
     * [ ] layoutService
     * [ ] themeService
+* Doc
+  * UML
+    * [ ] dispose
+    * [ ] fileService (stream & buffer)
+* Unit Test
+  * [ ] ...
 * UI
   * Component
     * [ ] 🐄action bar redesign
@@ -64,8 +70,6 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 ## 十二月 - December - 2021
 * Doc
   * UML
-    * [ ] dispose
-    * [ ] fileService (stream & buffer)
     * [x] configService (refactor)
 * Research
   * vscode源码
