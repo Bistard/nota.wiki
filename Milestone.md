@@ -46,6 +46,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * UML
     * [ ] dispose
     * [ ] fileService (stream & buffer)
+    * [x] configService (refactor)
 * Research
   * vscode源码
     * [x] fileService related code
@@ -54,7 +55,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [x] uri
   * [x] buffer
   * [x] stream
-  * [x] configService (refactor one)
+  * [x] configService (refactor)
   * [x] fileService
     * [x] read/write
     * [ ] 🐄others...
@@ -64,7 +65,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [x] eventEmitter
   * [x] Disposable
 * Core
-  * [x] brand new event emitter system
+  * [x] event emitter system (refactor)
   * [x] Unit-Testing-System (using `mocha`)
   * [x] Dispose Pattern Implementation
   * Services
