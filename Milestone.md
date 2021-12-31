@@ -41,7 +41,6 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 * Core
   * Services
     * [ ] 🐄layoutService
-    * [ ] 🐄configService refactor
 ## 十二月 - December - 2021
 * Doc
   * UML
@@ -55,6 +54,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [x] uri
   * [x] buffer
   * [x] stream
+  * [x] configService (refactor one)
   * [x] fileService
     * [x] read/write
     * [ ] 🐄others...
@@ -71,6 +71,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [ ] markdownFileService
     * [ ] ⛄logService
     * [ ] markdownService
+    * [x] configService refactor
     * [x] fileService
       * [ ] 🐄new events (relies on the new eventEmitter)
       * provider
