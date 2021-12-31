@@ -33,14 +33,27 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 └─test   # 测试文件
 ```
 ## 一月 - January - 2022
+* vscode源码阅读
+  * services
+    * [ ] storageService
+    * [ ] layoutService
+    * [ ] themeService
 * UI
   * Component
     * [ ] 🐄action bar redesign
     * [ ] markdown redesign
       * [ ] ⚡testing milkdown
+  * Secondary
+    * [ ] ⚡️custom context menu
 * Core
+  * [ ] 🐄replace old event emitter
+  * [ ] noteBookManager (refactor)
+    * [ ] file tree (refactor)
   * Services
     * [ ] 🐄layoutService
+    * [ ] keyboardService
+      * [ ] shortcutService
+    * [ ] languageService
 ## 十二月 - December - 2021
 * Doc
   * UML
@@ -69,9 +82,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [x] Unit-Testing-System (using `mocha`)
   * [x] Dispose Pattern Implementation
   * Services
-    * [ ] markdownFileService
     * [ ] ⛄logService
-    * [ ] markdownService
     * [x] configService refactor
     * [x] fileService
       * [ ] 🐄new events (relies on the new eventEmitter)
@@ -88,9 +99,6 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 * common
   * data structure
     * [x] list
-* UI
-  * Secondary
-    * [ ] ⚡️custom context menu
 * Utility
   * [x] path.ts
 ## 九月 - September - 2021
@@ -98,23 +106,16 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * Services
     * [x] Dependency Injection Service (依赖注入系统)
       * [x] registerSingleton
-    * [ ] ⚡️themeService
     * [x] configService && globalConfigService
       * [x] isolate both from NoteBookManagerService
     * [x] contextMenuService
     * [x] componentService
     * [x] unitTestService
       * [x] support uri
-    * [ ] keyboardService
-      * [ ] shortcutService
-    * [ ] languageService
-  * noteBookSystem 笔记储存系统
-    * [ ] refactor: FileTree -> FileNode
   * textModel
     * [ ] initialization
     * [ ] MVVM (model-view-viewModel框架)
 * Feature
-  * [ ] outlineView (使用观察者模式)
   * Component
     * [x] TabBarComponent (重构）
   * UI
@@ -125,9 +126,6 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [x] requestIdleCallback()
   * vscode源码阅读
     * [x] fileService.ts && buffer.ts && stream.ts
-    * [ ] storageService.ts
-    * [ ] textModel.ts
-    * [ ] layoutService.ts
   * 数据结构
     * [ ] Piece Table
 * Discussion
