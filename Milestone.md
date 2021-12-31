@@ -43,6 +43,13 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [ ] 🐄action bar redesign
     * [ ] markdown redesign
       * [ ] ⚡testing milkdown
+    * ActionView
+      * [ ] ExplorerView (NotebookView)
+        * [ ] dropDown to select notebook
+      * [ ] outlineView
+    * Editor
+      * [ ] tabBarView (refactor)
+      * [ ] toolBarView
   * Secondary
     * [ ] ⚡️custom context menu
 * Core
