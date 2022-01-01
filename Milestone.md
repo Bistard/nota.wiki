@@ -43,10 +43,11 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [ ] dispose
     * [ ] fileService (stream & buffer)
 * Unit Test
-  * [ ] ...
+  * [ ] 🐄diskFileSystemProvider
+  * [ ] 🐄instantiationService
 * UI
   * Component
-    * [ ] 🐄actionBar (refactor)
+    * [x] actionBar (refactor)
     * [ ] 🐄actionView (refactor)
     * [ ] markdown redesign
       * [ ] ⚡testing milkdown
@@ -86,8 +87,6 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [x] fileService
     * [x] read/write
     * [ ] 🐄others...
-  * [ ] 🐄diskFileSystemProvider
-  * [ ] 🐄instantiationService
   * [x] list
   * [x] eventEmitter
   * [x] Disposable
