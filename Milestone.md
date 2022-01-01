@@ -60,7 +60,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * Basic
     * [ ] 🐄Button (refactor)
   * Secondary
-    * [ ] ⚡️custom context menu
+    * [ ] ⚡️custom context menu (refactor)
 * Core
   * [ ] 🐄WorkbenchLayout
   * [ ] 🐄replace old event emitter
