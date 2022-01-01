@@ -46,7 +46,8 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [ ] ...
 * UI
   * Component
-    * [ ] 🐄action bar (refactor & redesign)
+    * [ ] 🐄actionBar (refactor)
+    * [ ] 🐄actionView (refactor)
     * [ ] markdown redesign
       * [ ] ⚡testing milkdown
     * ActionView
@@ -61,11 +62,11 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * Secondary
     * [ ] ⚡️custom context menu
 * Core
+  * [ ] 🐄WorkbenchLayout
   * [ ] 🐄replace old event emitter
   * [ ] noteBookManager (refactor)
     * [ ] file tree (refactor)
   * Services
-    * [ ] layoutService
     * [ ] keyboardService
       * [ ] shortcutService
     * [ ] languageService
