@@ -47,8 +47,10 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [ ] 🐄instantiationService
 * UI
   * Component
-    * [x] actionBar (refactor)
-    * [ ] 🐄actionView (refactor)
+    * [x] actionBar (code refactor)
+      * [ ] 🐄UI redesign
+    * [x] actionView (code refactor)
+      * [ ] 🐄UI redesign
     * [ ] markdown redesign
       * [ ] ⚡testing milkdown
     * ActionView
@@ -56,17 +58,17 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
         * [ ] dropDown to select notebook
       * [ ] outlineView
     * Editor
-      * [ ] tabBarView (refactor)
+      * [ ] tabBarView (code refactor)
       * [ ] toolBarView
   * Basic
-    * [ ] 🐄Button (refactor)
+    * [ ] 🐄Button (code refactor)
   * Secondary
-    * [ ] ⚡️custom context menu (refactor)
+    * [ ] ⚡️custom context menu (code refactor)
 * Core
   * [ ] 🐄WorkbenchLayout
   * [ ] 🐄replace old event emitter
-  * [ ] noteBookManager (refactor)
-    * [ ] file tree (refactor)
+  * [ ] noteBookManager (code refactor)
+    * [ ] file tree (code refactor)
   * Services
     * [ ] keyboardService
       * [ ] shortcutService
@@ -74,7 +76,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 ## 十二月 - December - 2021
 * Doc
   * UML
-    * [x] configService (refactor)
+    * [x] configService (code refactor)
 * Research
   * vscode源码
     * [x] fileService related code
@@ -83,7 +85,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [x] uri
   * [x] buffer
   * [x] stream
-  * [x] configService (refactor)
+  * [x] configService (code refactor)
   * [x] fileService
     * [x] read/write
     * [ ] 🐄others...
@@ -91,7 +93,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [x] eventEmitter
   * [x] Disposable
 * Core
-  * [x] event emitter system (refactor)
+  * [x] event emitter system (code refactor)
   * [x] Unit-Testing-System (using `mocha`)
   * [x] Dispose Pattern Implementation
   * Services
