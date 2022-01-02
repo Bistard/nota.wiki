@@ -61,6 +61,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
       * [ ] tabBarView (code refactor)
       * [ ] toolBarView
   * Basic
+    * [x] Widget
     * [ ] 🐄Button (code refactor)
   * Secondary
     * [ ] ⚡️custom context menu (code refactor)
