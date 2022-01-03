@@ -67,6 +67,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * Basic
     * [x] Widget
     * [x] Button (code refactor)
+    * [ ] resize
   * Secondary
     * [ ] ⚡️custom context menu (code refactor)
     * [x] WidgetBar
