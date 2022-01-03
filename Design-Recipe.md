@@ -207,15 +207,6 @@ class FileNode {
 }
 ```
 
-#### 事件注册 (EventEmitter类)
-
-在注册event的时候, event名称请务必加上一个大写的**E** (和interface类似):
-
-```ts
-EVENT_EMITTER.register('EFileOnClick', (nodeInfo: FileNode) => FileNode.fileOnClick(nodeInfo));
-EVENT_EMITTER.register('EFolderOnClick', (nodeInfo: FileNode) => FileNode.folderOnClick(nodeInfo));
-```
-
 #### 标记
 
 某些代码准备后续回来写的时候, 可以考虑用一些标记 (目前源代码只包含下面两种), 方便到时候全局搜索, 可以快速定位哦:
