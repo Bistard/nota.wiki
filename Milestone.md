@@ -62,12 +62,12 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
       * [ ] toolBarView
   * Basic
     * [x] Widget
-    * [ ] 🐄Button (code refactor)
+    * [x] Button (code refactor)
   * Secondary
     * [ ] ⚡️custom context menu (code refactor)
-    * [ ] 🐄compositeBar
+    * [x] WidgetBar
 * Core
-  * [ ] 🐄WorkbenchLayout
+  * [x] WorkbenchLayout
   * [ ] 🐄replace old event emitter
   * [ ] noteBookManager (code refactor)
     * [ ] file tree (code refactor)
@@ -128,7 +128,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [x] contextMenuService
     * [x] componentService
     * [x] unitTestService
-      * [x] support uri
+      * [x] support URI
   * textModel
     * [ ] initialization
     * [ ] MVVM (model-view-viewModel框架)
