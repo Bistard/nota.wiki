@@ -36,8 +36,12 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 * vscode源码阅读
   * services
     * [ ] storageService
-    * [ ] layoutService
+    * [x] layoutService
     * [ ] themeService
+  * browers
+    * [x] BaseActionViewItem / ActionViewItem
+    * [x] ActionBar
+    * [x] CompositeBar
 * Doc
   * UML
     * [ ] dispose
