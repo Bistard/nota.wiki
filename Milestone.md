@@ -44,7 +44,8 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [x] CompositeBar
 * Doc
   * UML
-    * [ ] dispose
+    * [ ] 🚳dispose
+    * [ ] widget
     * [ ] fileService (stream & buffer)
 * Unit Test
   * [ ] 🐄diskFileSystemProvider
@@ -77,6 +78,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [ ] noteBookManager (code refactor)
     * [ ] file tree (code refactor)
   * Services
+    * [ ] iconService
     * [ ] keyboardService
       * [ ] shortcutService
     * [ ] languageService
