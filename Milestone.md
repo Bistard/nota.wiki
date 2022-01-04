@@ -54,7 +54,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * Component
     * [x] actionBar (code refactor)
       * [ ] 🐄UI redesign
-    * [x] actionView (code refactor)
+    * [ ] 🐄actionView (code refactor)
       * [ ] 🐄UI redesign
     * [ ] markdown redesign
       * [ ] ⚡testing milkdown
