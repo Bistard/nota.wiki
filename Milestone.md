@@ -69,6 +69,8 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [x] Widget
     * [x] Button (code refactor)
     * [ ] resize
+    * [x] new icon system (fantasticon)
+      * [ ] 🚳make it more organized
   * Secondary
     * [ ] ⚡️custom context menu (code refactor)
     * [x] WidgetBar
@@ -78,7 +80,6 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [ ] noteBookManager (code refactor)
     * [ ] file tree (code refactor)
   * Services
-    * [ ] iconService
     * [ ] keyboardService
       * [ ] shortcutService
     * [ ] languageService
