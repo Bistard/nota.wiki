@@ -57,7 +57,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [ ] 🐄actionView (code refactor)
       * [ ] 🐄UI redesign
     * [ ] markdown redesign
-      * [ ] ⚡testing milkdown
+      * [ ] ⚡testing `milkdown`
     * ActionView
       * [ ] ExplorerView (NotebookView)
         * [ ] dropDown to select notebook
@@ -69,8 +69,8 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [x] Widget
     * [x] Button (code refactor)
     * [ ] resize
-    * [x] new icon system (fantasticon)
-      * [ ] 🚳make it more organized
+    * [x] new icon system (`fantasticon`)
+      * [x] make it more organized
   * Secondary
     * [ ] ⚡️custom context menu (code refactor)
     * [x] WidgetBar
