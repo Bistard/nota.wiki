@@ -10,7 +10,7 @@
 | ...         | lots of unfinished |
 ## Description
 This roadmap list is currently maintained by Chris Li ([@Bistard](https://github.com/Bistard)), Jody Zhou ([@JodyZ0203](https://github.com/JodyZ0203)), Cindy Yang ([@cindy-cyber](https://github.com/cindy-cyber)).
-## Folder Structure (2021.12.25)
+## Folder Structure (2022.01.05)
 ```plaintext
 ├─base   # 基础代码
 │  ├─browser       # 通用元件
