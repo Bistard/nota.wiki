@@ -12,7 +12,6 @@
 This roadmap list is currently maintained by Chris Li ([@Bistard](https://github.com/Bistard)), Jody Zhou ([@JodyZ0203](https://github.com/JodyZ0203)), Cindy Yang ([@cindy-cyber](https://github.com/cindy-cyber)).
 ## Folder Structure (2021.12.25)
 ```plaintext
-├─assets # 静态资源
 ├─base   # 基础代码
 │  ├─browser       # 通用元件
 │  │  ├─basic          # 基础元件
