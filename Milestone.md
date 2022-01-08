@@ -3,6 +3,7 @@
 | ----------- | ----------- |
 | bullet      | not started |
 | checkmark   | completed   |
+| ⭐          | important  |
 | 🐄          | on-going (Chris)|
 | ⚡️          | on-going (Jody) |
 | ⛄         | on-going (Cindy) |
@@ -37,7 +38,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [ ] storageService
     * [x] layoutService
     * [ ] themeService
-  * browers
+  * browsers
     * [x] BaseActionViewItem / ActionViewItem
     * [x] ActionBar
     * [x] CompositeBar
@@ -77,7 +78,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [x] WorkbenchLayout
   * [ ] 🐄replace old event emitter
   * [ ] noteBookManager (code refactor)
-    * [ ] file tree (code refactor)
+    * [ ] ⭐file tree (code refactor)
   * Services
     * [ ] keyboardService
       * [ ] shortcutService
