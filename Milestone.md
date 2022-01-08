@@ -49,7 +49,9 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [ ] fileService (stream & buffer)
 * Unit Test
   * [ ] 🐄diskFileSystemProvider
+  * [ ] fileService [exist/createFile(Dir)/move/copy/delete/warn]
   * [x] instantiationService
+  * [x] dependency graph
 * UI
   * Component
     * [x] actionBar (code refactor)
@@ -98,7 +100,6 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [x] configService (code refactor)
   * [x] fileService
     * [x] read/write
-    * [ ] 🐄others...
   * [x] list
   * [x] eventEmitter
   * [x] Disposable
