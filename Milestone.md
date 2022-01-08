@@ -49,7 +49,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [ ] fileService (stream & buffer)
 * Unit Test
   * [ ] 🐄diskFileSystemProvider
-  * [ ] 🐄instantiationService
+  * [x] instantiationService
 * UI
   * Component
     * [x] actionBar (code refactor)
