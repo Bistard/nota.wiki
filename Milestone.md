@@ -38,6 +38,8 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [ ] storageService
     * [x] layoutService
     * [ ] themeService
+    * [x] languageService
+    * [x] sash / resizeable
   * browsers
     * [x] BaseActionViewItem / ActionViewItem
     * [x] ActionBar
@@ -70,7 +72,8 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * Basic
     * [x] Widget
     * [x] Button (code refactor)
-    * [ ] resize
+    * [ ] 🐄sash
+    * [ ] 🚳resizeable
     * [x] new icon system (`fantasticon`)
       * [x] make it more organized
   * Secondary
