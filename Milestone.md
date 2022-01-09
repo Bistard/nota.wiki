@@ -38,7 +38,6 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [ ] storageService
     * [x] layoutService
     * [ ] themeService
-    * [x] languageService
     * [x] sash / resizeable
   * browsers
     * [x] BaseActionViewItem / ActionViewItem
