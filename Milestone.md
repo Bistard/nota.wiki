@@ -71,7 +71,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * Basic
     * [x] Widget
     * [x] Button (code refactor)
-    * [ ] 🐄sash
+    * [x] sash
     * [ ] 🚳resizeable
     * [x] new icon system (`fantasticon`)
       * [x] make it more organized
@@ -80,7 +80,8 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [x] WidgetBar
 * Core
   * [x] WorkbenchLayout
-  * [ ] 🐄replace old event emitter
+    * [ ] 🐄workbench sub div are all absolute position
+  * [ ] replace old event emitter
   * [ ] noteBookManager (code refactor)
     * [ ] ⭐file tree (code refactor)
   * Services
