@@ -79,8 +79,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [ ] ⚡️custom context menu (code refactor)
     * [x] WidgetBar
 * Core
-  * [x] WorkbenchLayout
-    * [ ] 🐄workbench sub div are all absolute position
+  * [ ] 🐄WorkbenchLayout
   * [ ] replace old event emitter
   * [ ] noteBookManager (code refactor)
     * [ ] ⭐file tree (code refactor)
