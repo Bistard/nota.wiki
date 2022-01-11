@@ -11,7 +11,7 @@
 | ...         | lots of unfinished |
 ## Description
 This roadmap list is currently maintained by Chris Li ([@Bistard](https://github.com/Bistard)), Jody Zhou ([@JodyZ0203](https://github.com/JodyZ0203)), Cindy Yang ([@cindy-cyber](https://github.com/cindy-cyber)).
-## Folder Structure (2022.01.05)
+## Folder Structure (2022.01.11)
 ```plaintext
 ├─base   # 基础代码
 │  ├─browser       # 通用元件
@@ -25,6 +25,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 │  │  ├─model          # model类
 │  │  ├─service        # 公用服务类
 │  │  └─viewModel      # viewModel类
+│  ├─platform      # 平台相关功能
 │  ├─electron-main # electron主入口
 │  └─browser       # 渲染模块主入口
 │      ├─service       # 渲染进程服务类
