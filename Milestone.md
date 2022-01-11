@@ -79,6 +79,9 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * Secondary
     * [ ] ⚡️custom context menu (code refactor)
     * [x] WidgetBar
+* Platform
+  * i18n
+    * [ ] 🐄i18n
 * Core
   * [x] WorkbenchLayout
   * [ ] replace old event emitter
@@ -87,7 +90,6 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * Services
     * [ ] keyboardService
       * [ ] shortcutService
-    * [ ] languageService / i18n
 ## 十二月 - December - 2021
 * Doc
   * UML
