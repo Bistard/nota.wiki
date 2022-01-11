@@ -72,14 +72,14 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [x] Widget
     * [x] Button (code refactor)
     * [x] sash
-    * [ ] 🚳resizeable
+    * 🚳resizeable
     * [x] new icon system (`fantasticon`)
       * [x] make it more organized
   * Secondary
     * [ ] ⚡️custom context menu (code refactor)
     * [x] WidgetBar
 * Core
-  * [ ] 🐄WorkbenchLayout
+  * [x] WorkbenchLayout
   * [ ] replace old event emitter
   * [ ] noteBookManager (code refactor)
     * [ ] ⭐file tree (code refactor)
