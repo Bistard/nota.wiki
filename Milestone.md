@@ -81,7 +81,9 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [x] WidgetBar
 * Platform
   * i18n
-    * [ ] 🐄i18n
+    * [x] i18n
+      * [ ] english
+      * [ ] chinese (simplified)
 * Core
   * [x] WorkbenchLayout
   * [ ] replace old event emitter
