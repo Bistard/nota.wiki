@@ -40,6 +40,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [x] layoutService
     * [ ] themeService
     * [x] sash / resizeable
+    * [ ] 🐄explorerView / explorerModel / AsyncDataTree.ts
   * browsers
     * [x] BaseActionViewItem / ActionViewItem
     * [x] ActionBar
@@ -50,7 +51,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [ ] widget
     * [ ] fileService (stream & buffer)
 * Unit Test
-  * [ ] 🐄diskFileSystemProvider
+  * [ ] diskFileSystemProvider
   * [ ] fileService [exist/createFile(Dir)/move/copy/delete/warn]
   * [x] instantiationService
   * [x] dependency graph
