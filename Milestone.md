@@ -55,6 +55,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [x] instantiationService
   * [x] dependency graph
 * UI
+  * [x] HarmonyOS sans
   * Component
     * [x] actionBar (code refactor)
       * [ ] 🐄UI redesign
