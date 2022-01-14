@@ -40,7 +40,10 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [x] layoutService
     * [ ] themeService
     * [x] sash / resizeable
-    * [ ] 🐄explorerView / explorerModel / AsyncDataTree.ts
+    * [ ] explorerView / explorerModel
+      * [ ] AsyncDataTree / ObjectTree / AbstractTree
+    * [ ] 🐄ListView<T>
+      * [ ] SmoothScrollableElement / Scrollable
   * browsers
     * [x] BaseActionViewItem / ActionViewItem
     * [x] ActionBar
@@ -78,6 +81,8 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * 🚳resizeable
     * [x] new icon system (`fantasticon`)
       * [x] make it more organized
+    * [ ] Scrollable
+    * [ ] ListView
   * Secondary
     * [ ] ⚡️custom context menu (code refactor)
     * [x] WidgetBar
