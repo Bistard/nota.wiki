@@ -16,6 +16,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 ├─base   # 基础代码
 │  ├─browser       # 通用元件
 │  │  ├─basic          # 基础元件
+│  │  ├─icon           # 图标文件
 │  │  └─secondary      # 复合元件
 │  ├─common        # 公用接口
 │  ├─electron      # electron相关接口
