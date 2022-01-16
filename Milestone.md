@@ -92,6 +92,8 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * i18n
     * [x] i18n
       * [x] en && zh-cn
+* Base
+  * [ ] uri (refactor)
 * Core
   * [x] WorkbenchLayout
   * [ ] replace old event emitter
