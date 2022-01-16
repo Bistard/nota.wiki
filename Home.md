@@ -2,7 +2,7 @@ Welcome to the MarkdownNote wiki!
 
 **项目使用语言**: TypeScript
 
-**现有代码行数**: 15k+ (2021.12.26) （code + comment + space)
+**现有代码行数**: 15k+ (2021.1.15) （code + comment + space)
 
 **涉及到的技术 (我们的理念是能不能现有的框架就不用, 我们徒手造)**: 
 * [x] Electron
