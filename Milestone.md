@@ -57,6 +57,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 * Unit Test
   * [ ] diskFileSystemProvider
   * [ ] fileService [exist/createFile(Dir)/move/copy/delete/warn]
+    * [ ] compare different reading method (buffer at once vs stream)
   * [x] instantiationService
   * [x] dependency graph
 * UI
