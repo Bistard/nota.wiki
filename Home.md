@@ -14,7 +14,10 @@ Welcome to the MarkdownNote wiki!
 
 **涉及到的技术范围**: software development, full-stack development, system design, UI design, 熟悉OOP (object-oriented programming), 各种Design Patterns, 相关技术的前沿算法，复杂数据结构
 
-**需要阅读的东西**: 项目源代码 (废话...), vscode源码 (重中之重), 还有其他的第三方库我们可能需要参考, 比如milkdown, tui.editor, marktext等等
+**开发时需要阅读的东西**: 
+* [x] 项目源代码 (废话...)
+* [x] vscode源码 (重中之重，架构设计会经常见到vscode的影子)
+* [x] 还有其他的第三方库我们可能需要参考, 比如milkdown, tui.editor, marktext等等
 
 **已有的主要系统**: 
 * [x] 📌Dependency injection (依赖注入系统, 关键底层架构)
