@@ -83,7 +83,8 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * 🚳resizeable
     * [x] new icon system (`fantasticon`)
       * [x] make it more organized
-    * [ ] Scrollale && scrollbar
+    * [x] Scrollale
+      * [ ] scrollbar
     * [ ] ListView
       * [ ] draggable
   * Secondary
