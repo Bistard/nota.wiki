@@ -86,7 +86,8 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [x] Scrollale
       * [ ] scrollbar
     * [ ] ListView
-      * [ ] draggable
+      * [ ] drag and drop support
+      * [ ] keyboard support
   * Secondary
     * [ ] ⚡️custom context menu (code refactor)
     * [x] WidgetBar
