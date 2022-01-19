@@ -43,8 +43,8 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [x] sash / resizeable
     * [ ] explorerView / explorerModel
       * [ ] AsyncDataTree / ObjectTree / AbstractTree
-    * [ ] 🐄ListView<T>
-      * [ ] SmoothScrollableElement / Scrollable
+    * [ ] ListView
+      * [x] ScrollableElement / Scrollable / Scrollbar
   * browsers
     * [x] BaseActionViewItem / ActionViewItem
     * [x] ActionBar
