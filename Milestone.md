@@ -66,9 +66,9 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [x] HarmonyOS sans
   * Component
     * [x] actionBar (code refactor)
-      * [ ] 🐄UI redesign
-    * [ ] 🐄actionView (code refactor)
-      * [ ] 🐄UI redesign
+      * [ ] UI redesign
+    * [ ] actionView (code refactor)
+      * [ ] UI redesign
     * [ ] markdown redesign
       * [ ] ⚡testing `milkdown`
     * ActionView
@@ -85,14 +85,14 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * 🚳resizeable
     * [x] new icon system (`fantasticon`)
       * [x] make it more organized
-    * [x] ScrollableWidget
-      * [x] scrollbar
-    * [ ] ListView
-      * [ ] drag and drop support
-      * [ ] keyboard support
   * Secondary
     * [ ] ⚡️custom context menu (code refactor)
     * [x] WidgetBar
+    * [x] ScrollableWidget
+      * [x] scrollbar
+    * [ ] 🐄ListView
+      * [ ] drag and drop support
+      * [ ] keyboard support
 * Platform
   * i18n
     * [x] i18n
@@ -100,7 +100,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 * Base
   * [ ] uri (refactor)
   * [x] Scrollable
-  * [x] Range
+  * [ ] 🐄Range
 * Core
   * [x] WorkbenchLayout
   * [ ] replace old event emitter
