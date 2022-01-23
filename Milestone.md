@@ -45,6 +45,8 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
       * [ ] AsyncDataTree / ObjectTree / AbstractTree
     * [ ] ListView
       * [x] ScrollableElement / Scrollable / Scrollbar
+      * [x] Range
+      * [ ] RowCache
   * browsers
     * [x] BaseActionViewItem / ActionViewItem
     * [x] ActionBar
@@ -85,7 +87,6 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
       * [x] make it more organized
     * [x] ScrollableWidget
       * [x] scrollbar
-      * [x] Scrollable
     * [ ] ListView
       * [ ] drag and drop support
       * [ ] keyboard support
@@ -98,6 +99,8 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
       * [x] en && zh-cn
 * Base
   * [ ] uri (refactor)
+  * [x] Scrollable
+  * [x] Range
 * Core
   * [x] WorkbenchLayout
   * [ ] replace old event emitter
