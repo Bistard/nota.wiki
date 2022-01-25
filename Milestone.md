@@ -45,9 +45,9 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
       * [ ] ObjectTree
         * [ ] ObjectTreeModel
           * [ ] IndexTreeModel
-      * [ ] AbstractTree
-        * [ ] view -> TreeNodeList
-        * [ ] model -> ITreeModel
+      * [ ] AbstractTree (view model)
+        * [ ] TreeNodeList (view)
+        * [ ] ITreeModel (model)
 * UI
   * MVVM
     * [ ] explorer [tree model] / [tree view] / [tree view model]
@@ -63,7 +63,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [x] ActionBar
     * [x] CompositeBar
   * UI
-    * [ ] TreeNodeList
+    * [ ] List
       * [ ] ListView
         * [x] ScrollableElement / Scrollable / Scrollbar
         * [x] Range
