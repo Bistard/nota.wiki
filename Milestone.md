@@ -34,6 +34,17 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 ├─styles # css文件
 └─test   # 测试文件
 ```
+## 二月 - Febuary - 2022
+* vscode源码阅读
+  * UI
+    * [ ] explorerView / explorerModel
+      * [ ] AsyncDataTree
+      * [ ] ObjectTree
+        * [ ] ObjectTreeModel
+          * [ ] IndexTreeModel
+      * [ ] AbstractTree
+        * [ ] view -> TreeNodeList
+        * [ ] model -> ITreeModel
 ## 一月 - January - 2022
 * vscode源码阅读
   * services
@@ -41,16 +52,16 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [x] layoutService
     * [ ] themeService
     * [x] sash / resizeable
-    * [ ] explorerView / explorerModel
-      * [ ] AsyncDataTree / ObjectTree / AbstractTree
-    * [ ] ListView
-      * [x] ScrollableElement / Scrollable / Scrollbar
-      * [x] Range
-      * [ ] RowCache
   * browsers
     * [x] BaseActionViewItem / ActionViewItem
     * [x] ActionBar
     * [x] CompositeBar
+  * UI
+    * [ ] TreeNodeList
+      * [ ] ListView
+        * [x] ScrollableElement / Scrollable / Scrollbar
+        * [x] Range
+        * [ ] RowCache
 * Doc
   * UML
     * [ ] 🚳dispose
