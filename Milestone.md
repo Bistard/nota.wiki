@@ -36,6 +36,9 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 ```
 ## 二月 - Febuary - 2022
 * vscode源码阅读
+  * data structure
+    * [ ] B tree
+    * [ ] index tree
   * UI
     * [ ] explorerView / explorerModel
       * [ ] AsyncDataTree
@@ -45,6 +48,9 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
       * [ ] AbstractTree
         * [ ] view -> TreeNodeList
         * [ ] model -> ITreeModel
+* UI
+  * MVVM
+    * [ ] explorer [tree model] / [tree view] / [tree view model]
 ## 一月 - January - 2022
 * vscode源码阅读
   * services
@@ -64,8 +70,6 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
         * [ ] RowCache
 * Doc
   * UML
-    * [ ] 🚳dispose
-    * [ ] widget
     * [ ] fileService (stream & buffer)
 * Unit Test
   * [ ] diskFileSystemProvider
@@ -217,3 +221,4 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 * Discussion
   * [x] editor上半部分UI基调
 ## 七月 - July - 2021
+* [x] base code
