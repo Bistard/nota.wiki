@@ -34,7 +34,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 ├─styles # css文件
 └─test   # 测试文件
 ```
-## 二月 - Febuary - 2022
+## 二月 - February - 2022
 * vscode源码阅读
   * data structure
     * [ ] B tree
