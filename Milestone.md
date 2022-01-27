@@ -122,6 +122,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [ ] noteBookManager (code refactor)
     * [ ] ⭐file tree (code refactor)
   * Services
+    * [x] logService
     * [ ] keyboardService
       * [ ] shortcutService
 ## 十二月 - December - 2021
@@ -147,7 +148,6 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [x] Unit-Testing-System (using `mocha`)
   * [x] Dispose Pattern Implementation
   * Services
-    * [ ] ⛄logService
     * [x] configService refactor
     * [x] fileService
       * [ ] 🐄new events (relies on the new eventEmitter)
