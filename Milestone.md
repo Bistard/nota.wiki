@@ -66,7 +66,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [ ] List
       * [ ] ListView
         * [x] ScrollableElement / Scrollable / Scrollbar
-        * [x] Range
+        * [x] Range / RangeMap
         * [ ] RowCache
 * Doc
   * UML
