@@ -39,6 +39,9 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * data structure
     * [ ] B tree
     * [ ] index tree
+  * services
+    * [ ] storageService
+    * [ ] themeService
   * UI
     * [ ] explorerView / explorerModel
       * [ ] AsyncDataTree
@@ -48,40 +51,23 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
       * [ ] AbstractTree (view model)
         * [ ] TreeNodeList (view)
         * [ ] ITreeModel (model)
-* UI
-  * MVVM
-    * [ ] explorer [tree model] / [tree view] / [tree view model]
-## 一月 - January - 2022
-* vscode源码阅读
-  * services
-    * [ ] storageService
-    * [x] layoutService
-    * [ ] themeService
-    * [x] sash / resizeable
-  * browsers
-    * [x] BaseActionViewItem / ActionViewItem
-    * [x] ActionBar
-    * [x] CompositeBar
-  * UI
-    * [ ] List
-      * [ ] ListView
-        * [x] ScrollableElement / Scrollable / Scrollbar
-        * [x] Range / RangeMap
-        * [x] RowCache / Renderer
-* Doc
-  * UML
-    * [ ] fileService (stream & buffer)
 * Unit Test
   * [ ] diskFileSystemProvider
   * [ ] fileService [exist/createFile(Dir)/move/copy/delete/warn]
     * [ ] compare different reading method (buffer at once vs stream)
-  * [x] instantiationService
-  * [x] dependency graph
+* Base
+  * [ ] uri (refactor)
+* Core
+  * [ ] replace old event emitter
+  * [ ] noteBookManager (code refactor)
+    * [ ] file tree (code refactor)
+  * Services
+    * [ ] keyboardService
+      * [ ] shortcutService
 * UI
-  * [x] HarmonyOS sans
+  * MVVM
+    * [ ] explorer [tree model] / [tree view] / [tree view model]
   * Component
-    * [x] actionBar (code refactor)
-      * [ ] UI redesign
     * [ ] actionView (code refactor)
       * [ ] UI redesign
     * [ ] markdown redesign
@@ -93,38 +79,51 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * Editor
       * [ ] tabBarView (code refactor)
       * [ ] toolBarView
+  * Secondary
+    * [ ] ⚡️custom context menu (code refactor)
+    * [ ] 🐄ListView
+      * [ ] drag and drop support
+      * [ ] keyboard support
+## 一月 - January - 2022
+* vscode源码阅读
+  * services
+    * [x] layoutService
+    * [x] sash / resizeable
+  * browsers
+    * [x] BaseActionViewItem / ActionViewItem
+    * [x] ActionBar
+    * [x] CompositeBar
+  * UI
+    * [x] ScrollableElement / Scrollable / Scrollbar
+    * [x] Range / RangeMap
+    * [x] RowCache / Renderer
+* Unit Test
+  * [x] instantiationService
+  * [x] dependency graph
+* UI
+  * [x] HarmonyOS sans
+  * Component
+    * [x] actionBar (code refactor)
   * Basic
     * [x] Widget
     * [x] Button (code refactor)
     * [x] sash
-    * 🚳resizeable
+      * 🚳resizeable
     * [x] new icon system (`fantasticon`)
       * [x] make it more organized
   * Secondary
-    * [ ] ⚡️custom context menu (code refactor)
     * [x] WidgetBar
     * [x] ScrollableWidget
       * [x] scrollbar
-    * [ ] 🐄ListView
-      * [ ] drag and drop support
-      * [ ] keyboard support
 * Platform
-  * i18n
-    * [x] i18n
-      * [x] en && zh-cn
+  * [x] i18n (en && zh-cn)
 * Base
-  * [ ] uri (refactor)
   * [x] Scrollable
-  * [ ] 🐄Range
+  * [x] Range
 * Core
   * [x] WorkbenchLayout
-  * [ ] replace old event emitter
-  * [ ] noteBookManager (code refactor)
-    * [ ] ⭐file tree (code refactor)
   * Services
     * [x] logService
-    * [ ] keyboardService
-      * [ ] shortcutService
 ## 十二月 - December - 2021
 * Doc
   * UML
