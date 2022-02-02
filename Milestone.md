@@ -57,6 +57,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [ ] compare different reading method (buffer at once vs stream)
 * Base
   * [ ] uri (refactor)
+  * [ ] 🐄scrollable (refactor)
 * Core
   * [ ] replace old event emitter
   * [ ] noteBookManager (code refactor)
@@ -82,6 +83,8 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * Secondary
     * [ ] ⚡️custom context menu (code refactor)
     * [ ] 🐄ListView
+      * [ ] 🐄renderer
+      * [x] ListViewCache
       * [ ] drag and drop support
       * [ ] keyboard support
 ## 一月 - January - 2022
