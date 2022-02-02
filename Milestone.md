@@ -121,6 +121,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 * Base
   * [x] Scrollable
   * [x] Range
+  * [x] visibility controller
 * Core
   * [x] WorkbenchLayout
   * Services
