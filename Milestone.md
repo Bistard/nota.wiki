@@ -107,14 +107,12 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * Basic
     * [x] Widget
     * [x] Button (code refactor)
-    * [x] sash
-      * 🚳resizeable
+    * [x] sash && 🚳resizeable
     * [x] new icon system (`fantasticon`)
-      * [x] make it more organized
   * Secondary
     * [x] WidgetBar
     * [x] ScrollableWidget
-      * [x] scrollbar
+      * [x] scrollbar (vertical && horizontal)
 * Platform
   * [x] i18n (en && zh-cn)
 * Base
