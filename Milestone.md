@@ -57,7 +57,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 * Unit Test
   * [ ] diskFileSystemProvider
   * [ ] fileService [exist/createFile(Dir)/move/copy/delete/warn]
-    * [ ] compare different reading method (buffer at once vs stream)
+    * [ ] compare different reading methods (buffer at once vs stream)
 * Base
   * [ ] uri (refactor)
   * [x] scrollable (refactor)
@@ -88,7 +88,6 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [x] ListView (basic functionality)
       * [x] IListViewRenderer
       * [x] ListViewCache
-      * [ ] TBD
 ## 一月 - January - 2022
 * vscode源码阅读
   * services
