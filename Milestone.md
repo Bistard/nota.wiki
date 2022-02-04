@@ -60,7 +60,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [ ] compare different reading method (buffer at once vs stream)
 * Base
   * [ ] uri (refactor)
-  * [ ] 🐄scrollable (refactor)
+  * [x] scrollable (refactor)
 * Core
   * [ ] replace old event emitter
   * [ ] noteBookManager (code refactor)
@@ -85,11 +85,10 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
       * [ ] toolBarView
   * Secondary
     * [ ] ⚡️custom context menu (code refactor)
-    * [ ] 🐄ListView
-      * [ ] 🐄renderer
+    * [x] ListView (basic functionality)
+      * [x] IListViewRenderer
       * [x] ListViewCache
-      * [ ] drag and drop support
-      * [ ] keyboard support
+      * [ ] TBD
 ## 一月 - January - 2022
 * vscode源码阅读
   * services
