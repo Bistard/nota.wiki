@@ -54,6 +54,8 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
       * [ ] AbstractTree (view model)
         * [ ] TreeNodeList (view)
         * [ ] ITreeModel (model)
+    * [x] ListView
+    * [ ] 🐄ListWidget
 * Unit Test
   * [ ] diskFileSystemProvider
   * [ ] fileService [exist/createFile(Dir)/move/copy/delete/warn]
