@@ -56,7 +56,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
         * [ ] ITreeModel (model)
     * [x] ListView
     * [ ] 🐄ListWidget
-      * [x] Trait
+      * [x] ListTrait
 * Unit Test
   * [ ] diskFileSystemProvider
   * [ ] fileService [exist/createFile(Dir)/move/copy/delete/warn]
