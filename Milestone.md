@@ -69,8 +69,8 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [ ] noteBookManager (code refactor)
     * [ ] file tree (code refactor)
   * Services
-    * [ ] keyboardService
-      * [ ] shortcutService
+    * [ ] 🐄keyboardService
+      * [ ] 🐄shortcutService
 * UI
   * MVVM
     * [ ] explorer [tree model] / [tree view] / [tree view model]
