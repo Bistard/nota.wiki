@@ -64,13 +64,14 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 * Base
   * [ ] uri (refactor)
   * [x] scrollable (refactor)
+  * [x] hash (🚳object hashing)
 * Core
   * [ ] replace old event emitter
   * [ ] noteBookManager (code refactor)
     * [ ] file tree (code refactor)
   * Services
-    * [ ] 🐄keyboardService
-      * [ ] 🐄shortcutService
+    * [x] keyboardService
+      * [x] shortcutService
 * UI
   * MVVM
     * [ ] explorer [tree model] / [tree view] / [tree view model]
