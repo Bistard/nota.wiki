@@ -65,6 +65,9 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [ ] uri (refactor)
   * [x] scrollable (refactor)
   * [x] hash (🚳object hashing)
+  * Event
+    * [x] DomEmitter
+    * [ ] priorityEmitter
 * Core
   * [ ] replace old event emitter
   * [ ] noteBookManager (code refactor)
