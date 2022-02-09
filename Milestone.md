@@ -55,8 +55,9 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
         * [ ] TreeNodeList (view)
         * [ ] ITreeModel (model)
     * [x] ListView
-    * [ ] 🐄ListWidget
+    * [x] ListWidget
       * [x] ListTrait
+      * [x] pipelineRenderer
 * Unit Test
   * [ ] diskFileSystemProvider
   * [ ] fileService [exist/createFile(Dir)/move/copy/delete/warn]
@@ -67,7 +68,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [x] hash (🚳object hashing)
   * Event
     * [x] DomEmitter
-    * [ ] priorityEmitter
+    * [ ] 🐄priorityEmitter
 * Core
   * [ ] replace old event emitter
   * [ ] noteBookManager (code refactor)
@@ -92,6 +93,9 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
       * [ ] toolBarView
   * Secondary
     * [ ] ⚡️custom context menu (code refactor)
+    * [ d] 🐄ListWidget
+      * [ ] 🐄pipelineRenderer
+      * [ ] 🐄selection & focus trait
     * [x] ListView (basic functionality)
       * [x] IListViewRenderer
       * [x] ListViewCache
