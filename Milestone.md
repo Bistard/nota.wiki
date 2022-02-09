@@ -93,7 +93,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
       * [ ] toolBarView
   * Secondary
     * [ ] ⚡️custom context menu (code refactor)
-    * [ d] 🐄ListWidget
+    * [x] ListWidget
       * [ ] 🐄pipelineRenderer
       * [ ] 🐄selection & focus trait
     * [x] ListView (basic functionality)
