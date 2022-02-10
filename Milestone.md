@@ -96,7 +96,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
     * [x] ListWidget
       * [x] pipelineRenderer
       * [x] focus support
-      * [ ] 🐄selection support
+      * [x] selection support
       * [ ] 🐄drag and drop support
     * [x] ListView (basic functionality)
       * [x] IListViewRenderer
