@@ -62,6 +62,8 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [ ] diskFileSystemProvider
   * [ ] fileService [exist/createFile(Dir)/move/copy/delete/warn]
     * [ ] compare different reading methods (buffer at once vs stream)
+  * [ ] 🐄new event emitters (Pauseable/Delayable/Singal)
+  * [ ] 🐄shortcutService (need a TestKeyboardService)
 * Base
   * [ ] uri (refactor)
   * [x] scrollable (refactor)
