@@ -63,7 +63,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [ ] fileService [exist/createFile(Dir)/move/copy/delete/warn]
     * [ ] compare different reading methods (buffer at once vs stream)
   * [x] new event emitters (Pauseable/Delayable/Singal)
-  * [ ] 🐄shortcutService (need a TestKeyboardService)
+  * [x] shortcutService (need a TestKeyboardService)
 * Base
   * [ ] uri (refactor)
   * [x] scrollable (refactor)
