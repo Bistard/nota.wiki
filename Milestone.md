@@ -69,7 +69,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [x] scrollable (refactor)
   * [x] hash (🚳object hashing)
   * Event
-    * [x] DomEmitter
+    * [x] DomEmitter / PauseableEmitter / DelayableEmitter / SingalEmitter
     * [ ] 🐄priorityEmitter
 * Core
   * [ ] replace old event emitter
