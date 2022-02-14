@@ -69,7 +69,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * [x] scrollable (refactor)
   * [x] hash (🚳object hashing)
   * Event
-    * [x] DomEmitter / PauseableEmitter / DelayableEmitter / SingalEmitter
+    * [x] DomEmitter / PauseableEmitter / DelayableEmitter / SingalEmitter / AsyncEmitter
     * [ ] 🐄priorityEmitter
 * Core
   * [ ] replace old event emitter
@@ -78,6 +78,7 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
   * Services
     * [x] keyboardService
       * [x] shortcutService
+    * [x] IpcService
 * UI
   * MVVM
     * [ ] explorer [tree model] / [tree view] / [tree view model]
