@@ -28,7 +28,7 @@ Welcome to the MarkdownNote wiki!
 * [x] 🔧configuration service (配置系统)
 * [x] 🌏i18n (多语言系统)
 * [x] ⌨keyboard/shortcut service（键盘/快捷键系统）
-* [ ] 🎄folder tree system（文件树系统）
+* [x] 🎄folder tree system（文件树系统）
 * [ ] more and more sub systems and services...
 
 **未来**:🌌 MVVM (model-view-viewModel), Piece Table 数据结构, textModel, rbTree (红黑树), 自平衡树，more and more complex and cool stuff!
