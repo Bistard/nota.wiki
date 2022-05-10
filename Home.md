@@ -28,6 +28,7 @@ Welcome to the MarkdownNote wiki!
 * [x] 🔧configuration service (配置系统)
 * [x] 🌏i18n (多语言系统)
 * [x] ⌨keyboard/shortcut service（键盘/快捷键系统）
+* [x] 🖊log service（日志系统）
 * [x] 🎄folder tree system（文件树系统）
 * [ ] more and more sub systems and services...
 
