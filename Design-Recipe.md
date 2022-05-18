@@ -2,11 +2,11 @@
 
 在此页没有概括到的代码规范之外, 只要不要太离谱, 可以随意发挥, 有需要我再加~
 这里的规范比较简单, 只列出重要的部分.
-* [命名 - Naming](#命名 - Naming)
-* [注释 - Comments](#注释 - Comments)
-* [类型 - Type](#类型 - Type)
-* [接口 - Interface](#接口 - Interface)
-* [其他 - Others](#其他 - Others)
+* [命名 - Naming](#命名---Naming)
+* [注释 - Comments](#注释---Comments)
+* [类型 - Type](#类型---Type)
+* [接口 - Interface](#接口---Interface)
+* [其他 - Others](#其他---Others)
 
 ## 命名 - Naming
 
@@ -14,7 +14,7 @@
 
 #### 函数
 
-第一个字母小写.
+第一个字母小写，剩下的每次分割都开始大写.
 
 ```ts
 function thisIsFunctionName(): void;
@@ -29,15 +29,44 @@ interface ISomeInterface;
 class SomeClass;
 ```
 
+在写体量较大的class的时候:
+
+第一，推荐为它单独写一个interface，譬如：
+```ts
+export interface IFileService {}
+export class FileService implements IFileService {}
+```
+第二，将public相关的field或者method的注释写在interface里面。
+
+这样我个人认为会有多个好处：
+* interface可以被看待成C语言中的header文件的作用，不需要去了解implementation，所有public相关的内容可以一览无遗。
+* 注释写在interface里面的好处：只要implements该interface的class，在vscode里，鼠标放在上面即会显示interface对应的注释，非常方便，可以减少重复的注释。翻阅真正的implementation的时候可以更加专注于实现本身，而不是函数本身的注释。
+
+
+在class的命名中，如果涉及到缩写的问题，我的建议是参考微软的design recipe：
+* 如果缩写本身只有两个字母，我们就采取缩写本身，例如:
+  > ```ts
+  > export class IOException {}
+  > ```
+* 如果超过或等于三个字母，我们采用第一个字母大写，剩下的小写，例如：
+  > ```ts
+  > export class XmlHttpRequest {}
+  > ```
+以上规则对于interface来说，计算字符的时候要算上`I`本身，因此永远都采用第二种方案，因为缩写最少也是两字母😀。
+
 #### 属性
 
-如果属性为private或者protected, 我们记以下 (不强求, 只是建议):
+如果属性为private或者protected, 我们记以下 (不强求, 只是建议), field我会选择单下划线，method我会选择双下划线:
 
 ```ts
 class SomeClass {
     private _someProperty: string;
     
-    protected _someBaseMethod(): void {
+    protected __someProtectedMethod(): void {
+        // ...
+    }
+
+    private __somePrivateMethod(): void {
         // ...
     }
 }
@@ -69,10 +98,12 @@ export const EVENT_EMITTER = new EventEmitter();
 ```ts
 /**
  * @description "this is your description."
- * 
- * `more detailed explaination is here.`
  * @param param "if param is not clear enough, write some comments"
- * @return "if return value is complicated, write some comments"
+ * @return "if the return value is complicated, write some comments"
+ * 
+ * @note If you need an extra notes, take them here.
+ *
+ * @throws Explain the exception situation.
  */
 export function funcName(): void {
     // ...
@@ -97,7 +128,7 @@ class someClass {
 }
 ```
 
-如果类方法为private, 则看情况写注释, 足够简单或者明确的话就无所谓啦.
+如果类方法为private, 建议全部都写上注释。
 
 ## 类型 - Type
 
