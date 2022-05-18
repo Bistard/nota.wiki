@@ -34,6 +34,12 @@ This roadmap list is currently maintained by Chris Li ([@Bistard](https://github
 ├─styles # css文件
 └─test   # 测试文件
 ```
+
+## 之后的事情 - After February 2022
+> 新的milestones全部写在了Github的Discussion Section区域。
+
+> All the newest milestones are posted in the Github discussion section.
+
 ## 二月 - February - 2022
 * Doc
   * UML
