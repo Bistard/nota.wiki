@@ -1,4 +1,4 @@
-Welcome to the MarkdownNote wiki!
+Welcome to the nota wiki!
 
 **项目使用语言**: TypeScript
 
