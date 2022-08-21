@@ -2,7 +2,7 @@ Welcome to the nota wiki!
 
 **项目使用语言**: TypeScript
 
-**现有代码行数**: 30k+ (2022.6.04) （code + comment + space)(~25k+) + (unit test)(~5k+)
+**现有代码行数**: 40k+ (2022.8.21) + (unit test)(~8k+)
 
 **涉及到的技术 (我们的理念是能不能现有的框架就不用, 我们徒手造)**: 
 * [x] Electron
